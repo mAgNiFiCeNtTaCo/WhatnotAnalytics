@@ -605,9 +605,9 @@ class L4_NeedDaysIsHonest(Db):
         part = heat["parts"][1]
         self.assertEqual((part["key"], part["status"], part["need_days"], part["action"]),
                          ("trends_yugioh", "not_enough_data", None, "longer_trends_file"))
-        self.assertIn("download a longer one (on Google Trends choose Past 5 years)", part["detail"])
+        self.assertIn("download a longer one (on Google Trends choose Past 12 months)", part["detail"])
         self.assertEqual((heat["status"], heat["need_days"]), ("not_enough_data", None))
-        self.assertIn("Download a longer one (on Google Trends choose Past 5 years)", heat["sentence"])
+        self.assertIn("Download a longer one (on Google Trends choose Past 12 months)", heat["sentence"])
         self.assertNotIn("more days", heat["sentence"])
 
 

@@ -269,10 +269,31 @@ def _result(conn, file_name, data, parsed, sha):
             ", ".join(terms)[:300])
         if parsed["rows_bad"]:
             message += " %d line%s could not be read." % (parsed["rows_bad"], "" if parsed["rows_bad"] == 1 else "s")
+        message += _warnings(rows, parsed["period"])
     return {"kind": KIND, "kind_label": KIND_LABEL, "rows_total": parsed["rows_total"], "rows_new": new,
             "rows_dup": dup, "rows_bad": parsed["rows_bad"], "problems": parsed["problems"],
             "sample": [dict(r) for r in rows[:10]], "date_from": min(days) if days else None,
             "date_to": max(days) if days else None, "message": message}
+
+
+def _warnings(rows, period):
+    """Plain warnings for a file that imports fine but helps the weekly verdict little or not at all
+    (seen on the owner's first real download, 2026-12-04: monthly points, Yu-Gi-Oh 0 in every month next to
+    Whatnot)."""
+    out = []
+    if period == "month":
+        out.append(" Warning: these are monthly points, and the verdict judges one week at a time. On Google "
+                   "Trends pick \"Past 12 months\" to get weekly points.")
+    per_term = {}
+    for r in rows:
+        n, low = per_term.get(r["term"], (0, 0))
+        per_term[r["term"]] = (n + 1, low + (1 if r["below_one"] or not r["value"] else 0))
+    for term, (n, low) in sorted(per_term.items()):
+        if term_game(term) == "yugioh" and n and low * 5 >= n * 4:
+            out.append(" Warning: %s is 0 or below 1 in %d of %d points, so it shows no ups and downs. A much "
+                       "bigger search term in the same chart (often Whatnot) squashes it: download again without "
+                       "that term." % (term, low, n))
+    return "".join(out)
 
 
 def _refused(reason):

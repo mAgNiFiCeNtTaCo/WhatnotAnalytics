@@ -405,7 +405,7 @@ class CategoryData:
                       "no_data": "No Google Trends value for this week.",
                       "not_enough_data": "This Google Trends file covers too few weeks to compare. Waiting "
                                          "does not add weeks to a file: download a longer one (on Google "
-                                         "Trends choose Past 5 years) and import it."}[p["status"]]
+                                         "Trends choose Past 12 months) and import it."}[p["status"]]
             if p["status"] == "not_enough_data":
                 p["need_days"] = None                      # waiting does not help: a longer file does
                 p["action"] = "longer_trends_file"
@@ -481,7 +481,7 @@ class CategoryData:
                     out["sentence"] = f"{lead}: about {out['need_days']} more days needed."
                 elif short_file:
                     out["sentence"] = (f"{lead}: your Google Trends file covers too few weeks. Download a "
-                                       "longer one (on Google Trends choose Past 5 years) and import it.")
+                                       "longer one (on Google Trends choose Past 12 months) and import it.")
                 elif all(p["status"] == "no_data" for p in outside):
                     out["sentence"] = (f"{lead}: there is no outside signal yet (sealed prices, a Google Trends "
                                        "file or your notes). Your own tile impressions alone cannot tell the "

@@ -139,7 +139,7 @@ A file with more than 200,000 rows is refused; download a shorter time range ins
 |---|---|
 | Seller Weekly Orders Report | Whatnot Seller Hub > Financials > Statements (one per week). Fills in sales from before the token and shows without numbers. |
 | Show Report | Seller Hub > Shipments > pick the show > Show Actions > Export Show Report. Gives sell-through. |
-| Google Trends | trends.google.com > Explore. Region United States, time "Past 5 years". Add these five together: Yu-Gi-Oh! Trading Card Game, Pokemon Trading Card Game, One Piece Card Game, sports cards, Whatnot. Download the chart's CSV. Always use the same five, about once a month. Each file is scaled to its own peak, so files are only compared within themselves. |
+| Google Trends | trends.google.com > Explore. Region United States, time "Past 12 months" (that gives one point a week; longer ranges give one a month, which can't judge a week). Add these four together: Yu-Gi-Oh! Trading Card Game, Pokemon Trading Card Game, One Piece Card Game, sports cards. Leave Whatnot out: it gets so many more searches that Yu-Gi-Oh shows as 0. Download the chart's CSV. Use the same four about once a month. Each file is scaled to its own peak, so files are only compared within themselves. The preview warns you when a file has monthly points or a Yu-Gi-Oh line stuck at 0. |
 
 ## Settings
 

@@ -65,6 +65,22 @@ class Base(unittest.TestCase):
 
 
 class Preview(Base):
+    def test_monthly_file_with_a_squashed_yugioh_line_is_warned_about(self):
+        # Shape of the owner's first real download (2026-12-04), values made up: "Past 5 years" now gives
+        # monthly points, and Whatnot in the same chart pushes Yu-Gi-Oh to 0 every month.
+        lines = ['"Time","Yu-Gi-Oh! Trading Card Game","Whatnot"']
+        for i in range(24):
+            lines.append('"%d-%02d-01",0,%d' % (2025 + i // 12, i % 12 + 1, 60 + i))
+        out = tc.preview(self.conn, "time_series_US.csv", "\n".join(lines).encode())
+        self.assertEqual(out["rows_new"], 24)                       # still importable
+        self.assertIn("monthly points", out["message"])
+        self.assertIn("Past 12 months", out["message"])
+        self.assertIn("Yu-Gi-Oh! Trading Card Game is 0 or below 1 in 24 of 24 points", out["message"])
+
+    def test_a_normal_weekly_file_has_no_warning(self):
+        out = tc.preview(self.conn, "multiTimeline.csv", data("old_weekly_5terms.csv"))
+        self.assertNotIn("Warning", out["message"])
+
     def test_old_weekly_layout(self):
         out = tc.preview(self.conn, "multiTimeline.csv", data("old_weekly_5terms.csv"))
         self.assertEqual(set(out), RESULT_KEYS)
