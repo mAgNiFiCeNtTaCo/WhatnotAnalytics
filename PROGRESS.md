@@ -40,5 +40,7 @@ Runs on the PC (port 5590) and the phone over Tailscale (port 5591, PIN).
   product (F1's accessory rule had refiled 5 live products).
 - Resources 2026-12-03 23:37 (app not running): WhatnotAnalytics 0 processes, project folder 19 MB (live data
   40 MB in %LOCALAPPDATA%); whole PC CPU 8% of 32 threads, RAM 28.3 of 64 GB, GPU 39%.
+- Published: public GitHub repo https://github.com/mAgNiFiCeNtTaCo/WhatnotAnalytics (MIT), clean snapshots only from
+  `tools/make_public.py` (leaves out the private research file, CLAUDE.md, user paths, the Downloads file name, the state).
 - Next: owner's token and first real Whatnot collection; check the verdict on real data; finish the backfill;
   confirm the show report columns with one real file.
