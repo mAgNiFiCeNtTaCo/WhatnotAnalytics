@@ -1,0 +1,13 @@
+Order Placed At UTC,Transaction Completed at UTC,Transaction Type,Order ID,Listing Title,Buy Format,Quantity Sold,Livestream ID,Livestream Title,Buyer Name,Transaction Currency,Transaction Amount,Post Coupon Price,Commission Fee,Payment Processing Fee,Ledger Transaction ID,Mystery Column
+2026-11-22 01:00:00,2026-11-25 10:00:00,Order Earnings,900201,Sample Box Break Spot 1,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,8.80,10.00,0.80,0.40,led-0201,x
+2026-11-22 01:05:00,2026-11-25 10:00:00,Order Earnings,900202,Sample Box Break Spot 2,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,abc,10.00,0.80,0.40,led-0202,x
+2026-11-22 01:10:00,2026-11-25 10:00:00,Order Earnings,,Sample Box Break Spot 3,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,8.80,10.00,0.80,0.40,,x
+sometime last week,,Order Earnings,900204,Sample Box Break Spot 4,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,8.80,10.00,0.80,0.40,led-0204,x
+2026-11-22 01:20:00,2026-11-25 10:00:00,Order Earnings,900205,Sample Box Break Spot 5,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,"12,50",10.00,0.80,0.40,led-0205,x
+2026-11-22 01:25:00,2026-11-25 10:00:00,Order Earnings,900206,Sample Box Break Spot 6,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,EUR,8.80,10.00,0.80,0.40,led-0206,x
+2026-11-22 01:30:00,2026-11-25 10:00:00,Order Earnings,900207,Sample Box Break Spot 7,Auction,one,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,8.80,10.00,0.80,0.40,led-0207,x
+2026-11-22 01:35:00,2026-11-25 10:00:00,Order Earnings,900208,Sample Box Break Spot 8,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,4.40,5.00,0.40,0.20,,x
+2026-11-22 01:35:00,2026-11-25 10:00:00,Order Earnings,900208,Sample Box Break Spot 8,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,4.40,5.00,0.40,0.20,,x
+2026-11-22 01:40:00,2026-11-25 10:00:00,Loyalty Bonus,900209,Sample Bonus,,,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,2.00,,,,led-0209,x
+,,,,,,,,,,,,,,,,
+2026-11-22 01:45:00,2026-11-25 10:00:00,Order Earnings,900210,Sample Box Break Spot 10,Auction,1,show-ddd-444,Sample Box Break Sunday,Sample Buyer Eight,USD,"$1,318.70","1,500.00",120.00,43.80,led-0210,x

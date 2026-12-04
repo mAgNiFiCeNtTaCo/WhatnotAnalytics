@@ -1,0 +1,43 @@
+{
+ "totalItems": 4,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "groupId": 24822,
+   "name": "Glorious Victors",
+   "abbreviation": "GLVI",
+   "isSupplemental": false,
+   "publishedOn": "2026-12-04T00:00:00",
+   "modifiedOn": "2026-11-30T19:02:55.24",
+   "categoryId": 2
+  },
+  {
+   "groupId": 24808,
+   "name": "Magnificent Maestros",
+   "abbreviation": "MAMS",
+   "isSupplemental": false,
+   "publishedOn": "2026-11-13T00:00:00",
+   "modifiedOn": "2026-11-16T20:56:52.137",
+   "categoryId": 2
+  },
+  {
+   "groupId": 24806,
+   "name": "Ultimate Tournament Pack 2",
+   "abbreviation": "UP02",
+   "isSupplemental": false,
+   "publishedOn": "2026-11-04T00:00:00",
+   "modifiedOn": "2026-11-06T14:06:26.083",
+   "categoryId": 2
+  },
+  {
+   "groupId": 126,
+   "name": "2003 Collectors Tin",
+   "abbreviation": "BPT",
+   "isSupplemental": false,
+   "publishedOn": "2003-09-01T00:00:00",
+   "modifiedOn": "2026-01-12T19:50:18.027",
+   "categoryId": 2
+  }
+ ]
+}

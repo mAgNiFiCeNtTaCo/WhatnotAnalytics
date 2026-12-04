@@ -1,0 +1,61 @@
+{
+  "project": "WhatnotAnalytics",
+  "about": "Analytics viewer for the Whatnot Yu-Gi-Oh category: is the category slow, or is it my streams?",
+  "runs": [
+    {
+      "title": "First build: research, plan, build, review, fix",
+      "date": "2026-12-03",
+      "summary": "One orchestrator ran 4 research stations, 5 builders, 3 reviewers and 2 fixers on the canvas (claude-fable-5-2). Result: the app with 463 tests, a 186-step end-to-end check, installed with a daily task; price history loaded back to 2025-01-29.",
+      "stages": [
+        {"name": "Orchestrator", "kind": "lead", "sessions": [
+          {"id": "2f112162", "role": "Orchestrator", "start": "2026-12-03T18:40", "end": "2026-12-03T23:40",
+           "did": "Briefs, plan, contract, paths/timeutil/db/fetch foundation, README, HOW_TO_USE, slop check, install, backfill, late classify fix", "outcome": "done", "files": 12}]},
+        {"name": "Research", "kind": "build", "sessions": [
+          {"id": "2b5e8ade", "role": "A: Whatnot official data", "start": "2026-12-03T18:42", "end": "2026-12-03T18:51",
+           "did": "Seller API v2 gives own shows/orders; no category data; Terms forbid scraping", "outcome": "done", "files": 1},
+          {"id": "c988f1a6", "role": "B: Third-party tools", "start": "2026-12-03T18:42", "end": "2026-12-03T18:51",
+           "did": "Every category-number tool scrapes Whatnot; none usable", "outcome": "done", "files": 1},
+          {"id": "ce0cf54d", "role": "C: Demand signals + calendar", "start": "2026-12-03T18:42", "end": "2026-12-03T18:51",
+           "did": "TCGCSV prices + archives, Google Trends by hand, Konami not automatable", "outcome": "done", "files": 1},
+          {"id": "a03caf08", "role": "D: Owner's other projects", "start": "2026-12-03T18:42", "end": "2026-12-03T19:45",
+           "did": "Local data map: no show list on the PC, so the API is needed for 0-sale streams", "outcome": "done", "files": 1}]},
+        {"name": "Builders", "kind": "build", "sessions": [
+          {"id": "dbbfc1d6", "role": "S1: Whatnot collector + file import", "start": "2026-12-03T19:34", "end": "2026-12-03T19:54",
+           "did": "Seller API collector, weekly/show-report importers with dry run and dedupe", "outcome": "done", "files": 15},
+          {"id": "0d2fa0da", "role": "S2: Prices + calendar", "start": "2026-12-03T19:34", "end": "2026-12-03T20:00",
+           "did": "TCGCSV daily + archive backfill, NewsBot (read only), calendar rules, Trends importer", "outcome": "done", "files": 13},
+          {"id": "d49d404d", "role": "S3: Analysis", "start": "2026-12-03T19:34", "end": "2026-12-03T20:07",
+           "did": "Verdict, me vs category, best times, products, forecast, exports", "outcome": "done", "files": 20},
+          {"id": "051f5620", "role": "S4: App + phone page", "start": "2026-12-03T19:34", "end": "2026-12-03T20:55",
+           "did": "Server, 10 tabs, SVG charts, phone page with PIN, installer", "outcome": "done", "files": 16},
+          {"id": "9c9e0c54", "role": "S5: Integration + tests", "start": "2026-12-03T20:04", "end": "2026-12-03T20:25",
+           "did": "Joined the parts, 341 tests, e2e 186/186, 46 screenshots", "outcome": "done", "files": 13}]},
+        {"name": "Review panel", "kind": "review", "sessions": [
+          {"id": "d7c46b56", "role": "R1: Maths and verdict", "start": "2026-12-03T20:23", "end": "2026-12-03T22:45",
+           "did": "1 high (own impressions decided the category), 7 medium, 8 low", "outcome": "done", "files": 1},
+          {"id": "a6945766", "role": "R2: Security and privacy", "start": "2026-12-03T20:23", "end": "2026-12-03T22:45",
+           "did": "1 high (raw import files kept buyer names), 1 medium, 3 low", "outcome": "done", "files": 1},
+          {"id": "2fb8da35", "role": "R3: Collection robustness", "start": "2026-12-03T20:23", "end": "2026-12-03T22:45",
+           "did": "1 high (orders missed after interrupted catch-up), 5 medium, 8 low", "outcome": "done", "files": 1},
+          {"id": "a4491d73", "role": "R1b: Maths retry", "start": "2026-12-03T22:42", "end": "2026-12-03T22:43",
+           "did": "Opened when R1 looked failed; closed at once because R1 had written its review", "outcome": "superseded", "files": 0}]},
+        {"name": "Fixes", "kind": "fix", "sessions": [
+          {"id": "7c760dde", "role": "F1: Security + collection fixes", "start": "2026-12-03T22:42", "end": "2026-12-03T23:14",
+           "did": "All R2/R3 findings incl. late L7/L8, each with a test", "outcome": "done", "files": 24},
+          {"id": "b2b61eb6", "role": "F2: Analysis fixes", "start": "2026-12-03T22:43", "end": "2026-12-03T23:12",
+           "did": "All R1 findings: outside signals only, drift-aware z, judged week, best-time rules", "outcome": "done", "files": 8}]}
+      ],
+      "events": [
+        {"at": "2026-12-03T19:00", "until": "2026-12-03T19:30", "text": "Plan shown; owner chose PC + phone, new token, daily run + backfill, hand notes"},
+        {"at": "2026-12-03T20:40", "until": "2026-12-03T22:40", "text": "Usage limit: reviewers paused"},
+        {"at": "2026-12-03T23:15", "until": "2026-12-03T23:35", "text": "Backfill: 97 weeks, then tcgcsv.com answered 429; stopped politely"}
+      ],
+      "lessons": [
+        "spawn-team and verify are refused when the project is off-screen: open-agent --run-now per station works.",
+        "A station marked LAST TURN ERRORED can still finish later: check its output file before opening a replacement.",
+        "Reviewers kept adding findings after the fix briefs were written: fixers should read the review files, not only the brief's list.",
+        "A classifier fix found by a reviewer can overcorrect: check it against the live data (5 sealed products were refiled wrongly)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+ "status": "ok",
+ "need_days": null,
+ "message": null,
+ "estimate": true,
+ "sources": [
+  {
+   "source": "whatnot_api",
+   "label": "Whatnot Seller API (your shows and orders)",
+   "last_updated": "2026-12-03T20:05:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "tcgcsv_daily",
+   "label": "TCGplayer prices (TCGCSV)",
+   "last_updated": "2026-12-03T20:06:10Z",
+   "stale_since": null
+  },
+  {
+   "source": "google_trends",
+   "label": "Google Trends files you imported",
+   "last_updated": "2026-10-20T15:00:00Z",
+   "stale_since": "2026-11-24T15:00:00Z"
+  },
+  {
+   "source": "notes",
+   "label": "Your category notes",
+   "last_updated": "2026-12-02T01:10:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "newsbot",
+   "label": "Yugioh_NewsBot calendar (sets, banlist, tournaments)",
+   "last_updated": "2026-12-03T20:05:30Z",
+   "stale_since": null
+  },
+  {
+   "source": "calendar",
+   "label": "Holidays, paydays and other calendar rules",
+   "last_updated": "2026-12-01T20:05:00Z",
+   "stale_since": null
+  }
+ ],
+ "generated_at": "2026-12-03T21:00:00Z",
+ "headline": "Yu-Gi-Oh this week: NORMAL (estimate, medium confidence). Your last 3 streams: BELOW your usual (viewers -30%, sales -45%). Most likely your streams, not the category.",
+ "category": {
+  "status": "ok",
+  "need_days": null,
+  "verdict": "normal",
+  "score_z": -0.3,
+  "change_pct": -2.1,
+  "confidence": "medium",
+  "week_start": "2026-11-30",
+  "sentence": "Yu-Gi-Oh looks normal this week: sealed prices are flat and your notes show the usual number of shows.",
+  "parts": [
+   {
+    "key": "price_heat_yugioh",
+    "label": "Yu-Gi-Oh sealed price heat",
+    "change_pct": 0.8,
+    "z": 0.2,
+    "status": "ok",
+    "detail": "booster boxes about flat (14 products)",
+    "source": "tcgcsv_daily",
+    "last_updated": "2026-12-03T20:06:10Z"
+   },
+   {
+    "key": "trends_yugioh",
+    "label": "Google searches for Yu-Gi-Oh",
+    "change_pct": null,
+    "z": null,
+    "status": "no_data",
+    "detail": "the last Trends file is older than 5 weeks",
+    "source": "google_trends",
+    "last_updated": "2026-10-20T15:00:00Z"
+   },
+   {
+    "key": "my_impressions",
+    "label": "How often Whatnot showed your stream",
+    "change_pct": -6.5,
+    "z": -0.6,
+    "status": "ok",
+    "detail": "1,840 an hour vs your usual 1,968",
+    "source": "whatnot_api",
+    "last_updated": "2026-12-03T20:05:00Z"
+   },
+   {
+    "key": "notes_yugioh",
+    "label": "Shows live in your notes",
+    "change_pct": -3.0,
+    "z": -0.2,
+    "status": "ok",
+    "detail": "median 32 shows vs 33 at similar hours",
+    "source": "notes",
+    "last_updated": "2026-12-02T01:10:00Z"
+   },
+   {
+    "key": "price_heat_pokemon",
+    "label": "Pokemon sealed price heat",
+    "change_pct": 3.9,
+    "z": 0.9,
+    "status": "ok",
+    "detail": "for comparison only",
+    "source": "tcgcsv_daily",
+    "last_updated": "2026-12-03T20:06:10Z"
+   },
+   {
+    "key": "price_heat_onepiece",
+    "label": "One Piece sealed price heat",
+    "change_pct": null,
+    "z": null,
+    "status": "not_enough_data",
+    "detail": "only 2 products this week",
+    "source": "tcgcsv_daily",
+    "last_updated": "2026-12-03T20:06:10Z"
+   }
+  ]
+ },
+ "me": {
+  "status": "ok",
+  "need_days": null,
+  "verdict": "below",
+  "metrics": {
+   "peak_viewers": {
+    "recent": 42,
+    "usual_median": 60,
+    "usual_mean": 63.4,
+    "change_pct": -30.0
+   },
+   "sales_cents": {
+    "recent": 28650,
+    "usual_median": 52100,
+    "usual_mean": 58730,
+    "change_pct": -45.0
+   },
+   "sales_count": {
+    "recent": 19,
+    "usual_median": 31,
+    "usual_mean": 33.2,
+    "change_pct": -38.7
+   },
+   "impressions": {
+    "recent": 5520,
+    "usual_median": 5904,
+    "usual_mean": 6110,
+    "change_pct": -6.5
+   }
+  },
+  "recent_show_ids": [
+   "s23",
+   "s24",
+   "s25"
+  ],
+  "sentence": "Your last 3 streams: viewers -30% and sales -45% against your usual (median of 14 streams in 8 weeks)."
+ },
+ "who": {
+  "answer": "your_streams",
+  "sentence": "You are down while the category looks normal, so it is more likely your streams than the category."
+ },
+ "best_time": {
+  "weekday": 4,
+  "hour": 19,
+  "label": "Friday 7 pm"
+ },
+ "next_bump": {
+  "title": "Burst Protocol",
+  "date": "2027-01-22",
+  "kind": "release",
+  "game": "yugioh"
+ }
+}

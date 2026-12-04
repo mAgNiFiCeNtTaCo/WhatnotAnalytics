@@ -1,0 +1,424 @@
+{
+ "status": "ok",
+ "need_days": null,
+ "message": null,
+ "estimate": true,
+ "sources": [
+  {
+   "source": "whatnot_api",
+   "label": "Whatnot Seller API (your shows and orders)",
+   "last_updated": "2026-12-03T20:05:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "tcgcsv_daily",
+   "label": "TCGplayer prices (TCGCSV)",
+   "last_updated": "2026-12-03T20:06:10Z",
+   "stale_since": null
+  },
+  {
+   "source": "google_trends",
+   "label": "Google Trends files you imported",
+   "last_updated": "2026-10-20T15:00:00Z",
+   "stale_since": "2026-11-24T15:00:00Z"
+  },
+  {
+   "source": "notes",
+   "label": "Your category notes",
+   "last_updated": "2026-12-02T01:10:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "newsbot",
+   "label": "Yugioh_NewsBot calendar (sets, banlist, tournaments)",
+   "last_updated": "2026-12-03T20:05:30Z",
+   "stale_since": null
+  },
+  {
+   "source": "calendar",
+   "label": "Holidays, paydays and other calendar rules",
+   "last_updated": "2026-12-01T20:05:00Z",
+   "stale_since": null
+  }
+ ],
+ "generated_at": "2026-12-03T21:00:00Z",
+ "events": [
+  {
+   "id": 11,
+   "kind": "payday",
+   "title": "Payday (Friday)",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "game": "all",
+   "weight": 0.3,
+   "source": "rules",
+   "created_by": "auto"
+  },
+  {
+   "id": 12,
+   "kind": "shopping",
+   "title": "Christmas run-up",
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-24",
+   "game": "all",
+   "weight": 1.0,
+   "source": "rules",
+   "created_by": "auto"
+  },
+  {
+   "id": 13,
+   "kind": "ycs",
+   "title": "YCS (date typed in by hand)",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "game": "yugioh",
+   "weight": 1.0,
+   "source": "owner",
+   "created_by": "owner"
+  },
+  {
+   "id": 14,
+   "kind": "holiday",
+   "title": "Christmas Day",
+   "start_date": "2026-12-25",
+   "end_date": null,
+   "game": "all",
+   "weight": 1.0,
+   "source": "rules",
+   "created_by": "auto"
+  },
+  {
+   "id": 15,
+   "kind": "release",
+   "title": "Burst Protocol",
+   "start_date": "2027-01-22",
+   "end_date": null,
+   "game": "yugioh",
+   "weight": 1.0,
+   "source": "newsbot",
+   "created_by": "auto"
+  },
+  {
+   "id": 16,
+   "kind": "release",
+   "title": "Pokemon: sample set",
+   "start_date": "2027-01-29",
+   "end_date": null,
+   "game": "pokemon",
+   "weight": 1.0,
+   "source": "tcgcsv",
+   "created_by": "auto"
+  }
+ ],
+ "forecast": {
+  "status": "ok",
+  "need_days": null,
+  "message": null,
+  "estimate": true,
+  "sources": [
+   {
+    "source": "whatnot_api",
+    "label": "Whatnot Seller API (your shows and orders)",
+    "last_updated": "2026-12-03T20:05:00Z",
+    "stale_since": null
+   },
+   {
+    "source": "tcgcsv_daily",
+    "label": "TCGplayer prices (TCGCSV)",
+    "last_updated": "2026-12-03T20:06:10Z",
+    "stale_since": null
+   },
+   {
+    "source": "calendar",
+    "label": "Holidays, paydays and other calendar rules",
+    "last_updated": "2026-12-01T20:05:00Z",
+    "stale_since": null
+   }
+  ],
+  "generated_at": "2026-12-03T21:00:00Z",
+  "method": "Each week's middle estimate is the median of your last 8 streamed weeks, times what that kind of week (release, holiday, payday) did to your past weeks. The range is how much your weeks have really varied (10th to 90th percentile).",
+  "series": [
+   {
+    "key": "my_sales_cents",
+    "label": "Your weekly sales",
+    "history": [
+     {
+      "week_start": "2026-08-31",
+      "value": 104000
+     },
+     {
+      "week_start": "2026-09-07",
+      "value": 124923
+     },
+     {
+      "week_start": "2026-09-14",
+      "value": 116931
+     },
+     {
+      "week_start": "2026-09-21",
+      "value": 91069
+     },
+     {
+      "week_start": "2026-09-28",
+      "value": null
+     },
+     {
+      "week_start": "2026-10-05",
+      "value": 104000
+     },
+     {
+      "week_start": "2026-10-12",
+      "value": 124923
+     },
+     {
+      "week_start": "2026-10-19",
+      "value": 116931
+     },
+     {
+      "week_start": "2026-10-26",
+      "value": 91069
+     },
+     {
+      "week_start": "2026-11-02",
+      "value": null
+     },
+     {
+      "week_start": "2026-11-09",
+      "value": 104000
+     },
+     {
+      "week_start": "2026-11-16",
+      "value": 124923
+     },
+     {
+      "week_start": "2026-11-23",
+      "value": 116931
+     },
+     {
+      "week_start": "2026-11-30",
+      "value": 91069
+     }
+    ],
+    "points": [
+     {
+      "week_start": "2026-12-07",
+      "low": 71000,
+      "mid": 101000,
+      "high": 139000
+     },
+     {
+      "week_start": "2026-12-14",
+      "low": 76000,
+      "mid": 108500,
+      "high": 150000
+     },
+     {
+      "week_start": "2026-12-21",
+      "low": 80500,
+      "mid": 115000,
+      "high": 158500
+     },
+     {
+      "week_start": "2026-12-28",
+      "low": 64000,
+      "mid": 92000,
+      "high": 127000
+     }
+    ]
+   },
+   {
+    "key": "my_peak_viewers",
+    "label": "Your weekly best peak viewers",
+    "history": [
+     {
+      "week_start": "2026-08-31",
+      "value": 62
+     },
+     {
+      "week_start": "2026-09-07",
+      "value": 70
+     },
+     {
+      "week_start": "2026-09-14",
+      "value": 70
+     },
+     {
+      "week_start": "2026-09-21",
+      "value": 62
+     },
+     {
+      "week_start": "2026-09-28",
+      "value": null
+     },
+     {
+      "week_start": "2026-10-05",
+      "value": 54
+     },
+     {
+      "week_start": "2026-10-12",
+      "value": 62
+     },
+     {
+      "week_start": "2026-10-19",
+      "value": 70
+     },
+     {
+      "week_start": "2026-10-26",
+      "value": 70
+     },
+     {
+      "week_start": "2026-11-02",
+      "value": null
+     },
+     {
+      "week_start": "2026-11-09",
+      "value": 54
+     },
+     {
+      "week_start": "2026-11-16",
+      "value": 54
+     },
+     {
+      "week_start": "2026-11-23",
+      "value": 62
+     },
+     {
+      "week_start": "2026-11-30",
+      "value": 70
+     }
+    ],
+    "points": [
+     {
+      "week_start": "2026-12-07",
+      "low": 44,
+      "mid": 60,
+      "high": 78
+     },
+     {
+      "week_start": "2026-12-14",
+      "low": 46,
+      "mid": 63,
+      "high": 82
+     },
+     {
+      "week_start": "2026-12-21",
+      "low": 49,
+      "mid": 67,
+      "high": 87
+     },
+     {
+      "week_start": "2026-12-28",
+      "low": 40,
+      "mid": 55,
+      "high": 71
+     }
+    ]
+   },
+   {
+    "key": "category_price_index_yugioh",
+    "label": "Yu-Gi-Oh sealed price index",
+    "history": [
+     {
+      "week_start": "2026-08-31",
+      "value": 101
+     },
+     {
+      "week_start": "2026-09-07",
+      "value": 103
+     },
+     {
+      "week_start": "2026-09-14",
+      "value": 104
+     },
+     {
+      "week_start": "2026-09-21",
+      "value": 103
+     },
+     {
+      "week_start": "2026-09-28",
+      "value": 102
+     },
+     {
+      "week_start": "2026-10-05",
+      "value": 101
+     },
+     {
+      "week_start": "2026-10-12",
+      "value": 99
+     },
+     {
+      "week_start": "2026-10-19",
+      "value": 99
+     },
+     {
+      "week_start": "2026-10-26",
+      "value": 100
+     },
+     {
+      "week_start": "2026-11-02",
+      "value": 102
+     },
+     {
+      "week_start": "2026-11-09",
+      "value": 104
+     },
+     {
+      "week_start": "2026-11-16",
+      "value": 105
+     },
+     {
+      "week_start": "2026-11-23",
+      "value": 104
+     },
+     {
+      "week_start": "2026-11-30",
+      "value": 103
+     }
+    ],
+    "points": [
+     {
+      "week_start": "2026-12-07",
+      "low": 99.1,
+      "mid": 101.6,
+      "high": 104.0
+     },
+     {
+      "week_start": "2026-12-14",
+      "low": 98.4,
+      "mid": 101.8,
+      "high": 105.1
+     },
+     {
+      "week_start": "2026-12-21",
+      "low": 97.9,
+      "mid": 102.0,
+      "high": 106.0
+     },
+     {
+      "week_start": "2026-12-28",
+      "low": 97.2,
+      "mid": 102.2,
+      "high": 107.3
+     }
+    ]
+   }
+  ],
+  "calendar_effects": [
+   {
+    "kind": "release",
+    "multiplier": 1.22,
+    "examples": 3
+   },
+   {
+    "kind": "holiday",
+    "multiplier": 0.8,
+    "examples": 2
+   },
+   {
+    "kind": "payday",
+    "multiplier": 1.0,
+    "examples": 1
+   }
+  ]
+ }
+}

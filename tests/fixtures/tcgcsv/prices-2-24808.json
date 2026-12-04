@@ -1,0 +1,60 @@
+{
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 711214,
+   "lowPrice": 169.99,
+   "midPrice": 214.99,
+   "highPrice": 1900.0,
+   "marketPrice": 172.89,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 715296,
+   "lowPrice": 19.88,
+   "midPrice": 24.7,
+   "highPrice": 999.99,
+   "marketPrice": 19.97,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 715297,
+   "lowPrice": 6.68,
+   "midPrice": 8.91,
+   "highPrice": 18.5,
+   "marketPrice": 8.82,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 731512,
+   "lowPrice": 4450.0,
+   "midPrice": 4450.0,
+   "highPrice": 4450.0,
+   "marketPrice": 2000.0,
+   "directLowPrice": null,
+   "subTypeName": "1st Edition"
+  },
+  {
+   "productId": 731532,
+   "lowPrice": 3039.39,
+   "midPrice": 3039.39,
+   "highPrice": 3039.39,
+   "marketPrice": 2500.0,
+   "directLowPrice": null,
+   "subTypeName": "1st Edition"
+  },
+  {
+   "productId": 731540,
+   "lowPrice": 5200.0,
+   "midPrice": 5200.0,
+   "highPrice": 5200.0,
+   "marketPrice": null,
+   "directLowPrice": null,
+   "subTypeName": "1st Edition"
+  }
+ ]
+}

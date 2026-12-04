@@ -1,0 +1,188 @@
+{
+ "totalItems": 7,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 711214,
+   "name": "Magnificent Maestros Display",
+   "cleanName": "Magnificent Maestros Display",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/711214_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "UPC",
+     "displayName": "UPC",
+     "value": "083717873266"
+    }
+   ]
+  },
+  {
+   "productId": 715296,
+   "name": "Magnificent Maestros Box",
+   "cleanName": "Magnificent Maestros Box",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715296_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/715296/yugioh-magnificent-maestros-magnificent-maestros-box",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "UPC",
+     "displayName": "UPC",
+     "value": "083717873273"
+    }
+   ]
+  },
+  {
+   "productId": 715297,
+   "name": "Magnificent Maestros Booster Pack",
+   "cleanName": "Magnificent Maestros Booster Pack",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715297_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/715297/yugioh-magnificent-maestros-magnificent-maestros-booster-pack",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "UPC",
+     "displayName": "UPC",
+     "value": "083717873266"
+    }
+   ]
+  },
+  {
+   "productId": 731532,
+   "name": "Borreload Liberator Dragon (GMR)",
+   "cleanName": "Borreload Liberator Dragon GMR",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/731532_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/731532/yugioh-magnificent-maestros-borreload-liberator-dragon-gmr",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "MAMS-EN016"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Grand Master Rare"
+    }
+   ]
+  },
+  {
+   "productId": 731512,
+   "name": "Galaxy-Eyes Photon Change Dragon (GMR)",
+   "cleanName": "Galaxy Eyes Photon Change Dragon GMR",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/731512_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/731512/yugioh-magnificent-maestros-galaxy-eyes-photon-change-dragon-gmr",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "MAMS-EN011"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Grand Master Rare"
+    }
+   ]
+  },
+  {
+   "productId": 731536,
+   "name": "Rokket Barrage (GMR)",
+   "cleanName": "Rokket Barrage GMR",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/731536_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/731536/yugioh-magnificent-maestros-rokket-barrage-gmr",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "MAMS-EN017"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Grand Master Rare"
+    }
+   ]
+  },
+  {
+   "productId": 731540,
+   "name": "Triple Borrel Launch (GMR)",
+   "cleanName": "Triple Borrel Launch GMR",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/731540_200w.jpg",
+   "categoryId": 2,
+   "groupId": 24808,
+   "url": "https://www.tcgplayer.com/product/731540/yugioh-magnificent-maestros-triple-borrel-launch-gmr",
+   "modifiedOn": "2026-11-13T05:13:35.453",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-13T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "MAMS-EN018"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Grand Master Rare"
+    }
+   ]
+  }
+ ]
+}

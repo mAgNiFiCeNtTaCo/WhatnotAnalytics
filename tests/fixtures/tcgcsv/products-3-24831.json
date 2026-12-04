@@ -1,0 +1,323 @@
+{
+ "totalItems": 16,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 712093,
+   "name": "Delta Reign 3 Pack Blister [Seel]",
+   "cleanName": "Delta Reign 3 Pack Blister Seel",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712093_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712093/pokemon-me06-delta-reign-delta-reign-3-pack-blister-seel",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712094,
+   "name": "Delta Reign Booster Box",
+   "cleanName": "Delta Reign Booster Box",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712094/pokemon-me06-delta-reign-delta-reign-booster-box",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712095,
+   "name": "Delta Reign Half Booster Box",
+   "cleanName": "Delta Reign Half Booster Box",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712095_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712095/pokemon-me06-delta-reign-delta-reign-half-booster-box",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712096,
+   "name": "Delta Reign Booster Box Case",
+   "cleanName": "Delta Reign Booster Box Case",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712096_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712096/pokemon-me06-delta-reign-delta-reign-booster-box-case",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712097,
+   "name": "Delta Reign Booster Bundle",
+   "cleanName": "Delta Reign Booster Bundle",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712097/pokemon-me06-delta-reign-delta-reign-booster-bundle",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712098,
+   "name": "Delta Reign Booster Bundle Case",
+   "cleanName": "Delta Reign Booster Bundle Case",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712098_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712098/pokemon-me06-delta-reign-delta-reign-booster-bundle-case",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712099,
+   "name": "Delta Reign Booster Pack",
+   "cleanName": "Delta Reign Booster Pack",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712099_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712099/pokemon-me06-delta-reign-delta-reign-booster-pack",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712100,
+   "name": "Delta Reign Booster Pack Art Bundle [Set of 4]",
+   "cleanName": "Delta Reign Booster Pack Art Bundle Set of 4",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712100_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712100/pokemon-me06-delta-reign-delta-reign-booster-pack-art-bundle-set-of-4",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712101,
+   "name": "Delta Reign Build & Battle Box",
+   "cleanName": "Delta Reign Build and Battle Box",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712101_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712101/pokemon-me06-delta-reign-delta-reign-build-and-battle-box",
+   "modifiedOn": "2026-11-20T05:10:16.643",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-20T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712102,
+   "name": "Delta Reign Elite Trainer Box",
+   "cleanName": "Delta Reign Elite Trainer Box",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712102/pokemon-me06-delta-reign-delta-reign-elite-trainer-box",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712103,
+   "name": "Delta Reign Elite Trainer Box Case",
+   "cleanName": "Delta Reign Elite Trainer Box Case",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712103_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712103/pokemon-me06-delta-reign-delta-reign-elite-trainer-box-case",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 712104,
+   "name": "Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
+   "cleanName": "Delta Reign Pokemon Center Elite Trainer Box Exclusive",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712104_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/712104/pokemon-me06-delta-reign-delta-reign-pokemon-center-elite-trainer-box-exclusive",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 728061,
+   "name": "Mega Rayquaza ex - 138/103",
+   "cleanName": "Mega Rayquaza ex 138 103",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728061_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/728061/pokemon-me06-delta-reign-mega-rayquaza-ex-138-103",
+   "modifiedOn": "2026-11-06T17:01:24.483",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Card Number",
+     "value": "138/103"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Special Illustration Rare"
+    }
+   ]
+  },
+  {
+   "productId": 728062,
+   "name": "Mega Rayquaza ex - 141/103",
+   "cleanName": "Mega Rayquaza ex 141 103",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728062_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/728062/pokemon-me06-delta-reign-mega-rayquaza-ex-141-103",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Card Number",
+     "value": "141/103"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Mega Hyper Rare"
+    }
+   ]
+  },
+  {
+   "productId": 728049,
+   "name": "Fletchinder",
+   "cleanName": "Fletchinder",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728049_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/728049/pokemon-me06-delta-reign-fletchinder",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Card Number",
+     "value": "087/103"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Common"
+    }
+   ]
+  },
+  {
+   "productId": 728048,
+   "name": "Fletchling",
+   "cleanName": "Fletchling",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728048_200w.jpg",
+   "categoryId": 3,
+   "groupId": 24831,
+   "url": "https://www.tcgplayer.com/product/728048/pokemon-me06-delta-reign-fletchling",
+   "modifiedOn": "2026-11-06T05:10:23.297",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-11-06T00:00:00",
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Number",
+     "displayName": "Card Number",
+     "value": "086/103"
+    },
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Common"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "totalItems": 5,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 733372,
+   "name": "The Dominance of God - 4th Anniversary Tournament Pack",
+   "cleanName": "The Dominance of God 4th Anniversary Tournament Pack",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/733372_200w.jpg",
+   "categoryId": 68,
+   "groupId": 24834,
+   "url": "https://www.tcgplayer.com/product/733372/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-the-dominance-of-god-4th-anniversary-tournament-pack",
+   "modifiedOn": "2026-11-13T19:26:01.023",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 733364,
+   "name": "Saint Killingham (064)",
+   "cleanName": "Saint Killingham 064",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/733364_200w.jpg",
+   "categoryId": 68,
+   "groupId": 24834,
+   "url": "https://www.tcgplayer.com/product/733364/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-saint-killingham-064",
+   "modifiedOn": "2026-11-13T19:12:48.04",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "UC"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "OP18-064"
+    }
+   ]
+  },
+  {
+   "productId": 733359,
+   "name": "Nami",
+   "cleanName": "Nami",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/733359_200w.jpg",
+   "categoryId": 68,
+   "groupId": 24834,
+   "url": "https://www.tcgplayer.com/product/733359/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-nami",
+   "modifiedOn": "2026-11-13T19:12:46.29",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "UC"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "OP18-030"
+    }
+   ]
+  },
+  {
+   "productId": 733329,
+   "name": "Oimo & Kashii",
+   "cleanName": "Oimo and Kashii",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/733329_200w.jpg",
+   "categoryId": 68,
+   "groupId": 24834,
+   "url": "https://www.tcgplayer.com/product/733329/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-oimo-and-kashii",
+   "modifiedOn": "2026-11-13T19:12:36.27",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "C"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "OP18-062"
+    }
+   ]
+  },
+  {
+   "productId": 733325,
+   "name": "Michael & Hoichael",
+   "cleanName": "Michael and Hoichael",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/733325_200w.jpg",
+   "categoryId": 68,
+   "groupId": 24834,
+   "url": "https://www.tcgplayer.com/product/733325/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-michael-and-hoichael",
+   "modifiedOn": "2026-11-13T19:12:35.23",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "C"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "OP18-035"
+    }
+   ]
+  }
+ ]
+}

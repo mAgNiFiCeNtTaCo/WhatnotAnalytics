@@ -1,0 +1,13 @@
+# live data, secrets, caches
+data/
+*.db
+*.db-wal
+*.db-shm
+whatnot-token.txt
+phone.json
+__pycache__/
+*.pyc
+.nodeterm/
+specs/shots/
+
+.public/

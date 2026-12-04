@@ -1,0 +1,173 @@
+{
+  "_about": "Hand-made replies in the shape documented on developers.whatnot.com (read 2026-12-03). Every id, title and name is made up. No real account was called.",
+
+  "shows_empty": {"data": [], "next_cursor": null},
+
+  "shows_ended_p1": {
+    "data": [
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000001", "title": "Sample Box Break Monday", "description": "Made-up show", "status": "ended", "visibility": "public", "scheduled_start_at": "2026-12-01T01:00:00.000Z", "ended_at": "2026-12-01T04:10:00.000Z", "created_at": "2026-11-28T18:30:00.000Z", "updated_at": "2026-12-01T04:10:05.000Z", "url": "https://www.whatnot.com/dashboard/lives/edit/11111111-aaaa-4aaa-8aaa-000000000001", "thumbnail": null},
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000002", "title": "Sample Singles Night", "description": null, "status": "ended", "visibility": "public", "scheduled_start_at": "2026-11-28T02:00:00.000Z", "ended_at": "2026-11-28T05:00:00.000Z", "created_at": "2026-11-25T18:30:00.000Z", "updated_at": "2026-11-28T05:00:05.000Z", "url": "https://www.whatnot.com/dashboard/lives/edit/11111111-aaaa-4aaa-8aaa-000000000002", "thumbnail": null}
+    ],
+    "next_cursor": "show-cursor-2"
+  },
+
+  "shows_ended_p2": {
+    "data": [
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000003", "title": "Sample Old Break", "description": null, "status": "ended", "visibility": "public", "scheduled_start_at": "2026-10-02T01:00:00.000Z", "ended_at": "2026-10-02T04:00:00.000Z", "created_at": "2026-09-30T18:30:00.000Z", "updated_at": "2026-10-02T04:00:05.000Z", "url": "https://www.whatnot.com/dashboard/lives/edit/11111111-aaaa-4aaa-8aaa-000000000003", "thumbnail": null}
+    ],
+    "next_cursor": null
+  },
+
+  "shows_one_recent": {
+    "data": [
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000001", "title": "Sample Box Break Monday", "description": null, "status": "ended", "visibility": "public", "scheduled_start_at": "2026-12-01T01:00:00.000Z", "ended_at": "2026-12-01T04:10:00.000Z", "created_at": "2026-11-28T18:30:00.000Z", "updated_at": "2026-12-01T04:10:05.000Z", "url": "https://www.whatnot.com/dashboard/lives/edit/11111111-aaaa-4aaa-8aaa-000000000001", "thumbnail": null}
+    ],
+    "next_cursor": null
+  },
+
+  "shows_live": {
+    "data": [
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000009", "title": "Sample Live Break", "description": null, "status": "live", "visibility": "public", "scheduled_start_at": "2026-12-03T17:00:00.000Z", "ended_at": null, "created_at": "2026-12-01T18:30:00.000Z", "updated_at": "2026-12-03T17:01:00.000Z", "url": "https://www.whatnot.com/dashboard/lives/edit/11111111-aaaa-4aaa-8aaa-000000000009", "thumbnail": null}
+    ],
+    "next_cursor": null
+  },
+
+  "shows_odd": {
+    "data": [
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000001", "title": "Sample Box Break Monday", "status": "ended", "visibility": "public", "scheduled_start_at": "2026-12-01T01:00:00.000Z", "ended_at": "2026-12-01T04:10:00.000Z"},
+      {"id": "11111111-aaaa-4aaa-8aaa-000000000002", "status": "archived"},
+      {"title": "A show with no id"},
+      "just some text",
+      {"id": 12345, "title": "Sample Numeric Id Show", "status": "ended", "scheduled_start_at": "not a date", "ended_at": 17, "brand_new_field": {"x": 1}}
+    ],
+    "next_cursor": null
+  },
+
+  "shows_not_a_list": {"items": [], "cursor": "abc"},
+
+  "analytics_s1": {
+    "show_id": "11111111-aaaa-4aaa-8aaa-000000000001", "title": "Sample Box Break Monday",
+    "start_time": "2026-12-01T01:03:20.000Z", "started_by_username": "sampleseller", "calculation_status": "GENERATED",
+    "average_order_value": {"amount": "21.50", "currency": "USD"}, "estimated_earnings": {"amount": "380.12", "currency": "USD"},
+    "giveaway_spend": {"amount": "9.00", "currency": "USD"}, "sales": {"amount": "430.00", "currency": "USD"},
+    "average_rating": 4.9, "show_clickthrough_rate": 3.25, "buyer_shares_count": 2, "buyers_count": 14,
+    "distinct_viewers_count": 310, "first_time_buyers_count": 4, "first_time_giveaway_winners_count": 1,
+    "giveaway_orders_count": 2, "giveaway_winners_count": 2, "max_concurrent_viewers": 48, "orders_count": 20,
+    "returning_buyers_count": 10, "returning_giveaway_winners_count": 1, "show_impression_count": 5200,
+    "stream_minutes": 187, "total_views": 640
+  },
+
+  "analytics_s2_zero_sales": {
+    "show_id": "11111111-aaaa-4aaa-8aaa-000000000002", "title": "Sample Singles Night",
+    "start_time": "2026-11-28T02:01:00.000Z", "started_by_username": "sampleseller", "calculation_status": "GENERATED",
+    "average_order_value": null, "estimated_earnings": {"amount": "0", "currency": "USD"},
+    "giveaway_spend": {"amount": "0", "currency": "USD"}, "sales": {"amount": "0", "currency": "USD"},
+    "average_rating": null, "show_clickthrough_rate": null, "buyer_shares_count": 0, "buyers_count": 0,
+    "distinct_viewers_count": 55, "first_time_buyers_count": 0, "first_time_giveaway_winners_count": 0,
+    "giveaway_orders_count": 0, "giveaway_winners_count": 0, "max_concurrent_viewers": 9, "orders_count": 0,
+    "returning_buyers_count": 0, "returning_giveaway_winners_count": 0, "show_impression_count": 0,
+    "stream_minutes": 179, "total_views": 80
+  },
+
+  "analytics_s3": {
+    "show_id": "11111111-aaaa-4aaa-8aaa-000000000003", "title": "Sample Old Break",
+    "start_time": "2026-10-02T01:02:00.000Z", "started_by_username": "sampleseller", "calculation_status": "GENERATED",
+    "average_order_value": {"amount": "18.00", "currency": "USD"}, "estimated_earnings": {"amount": "150.00", "currency": "USD"},
+    "giveaway_spend": {"amount": "0", "currency": "USD"}, "sales": {"amount": "180.00", "currency": "USD"},
+    "average_rating": 5, "show_clickthrough_rate": 2.5, "buyer_shares_count": 0, "buyers_count": 8,
+    "distinct_viewers_count": 200, "first_time_buyers_count": 2, "first_time_giveaway_winners_count": 0,
+    "giveaway_orders_count": 0, "giveaway_winners_count": 0, "max_concurrent_viewers": 30, "orders_count": 10,
+    "returning_buyers_count": 6, "returning_giveaway_winners_count": 0, "show_impression_count": 3000,
+    "stream_minutes": 178, "total_views": 400
+  },
+
+  "analytics_s1_pending": {
+    "show_id": "11111111-aaaa-4aaa-8aaa-000000000001", "title": "Sample Box Break Monday",
+    "start_time": "2026-12-01T01:03:20.000Z", "started_by_username": "sampleseller", "calculation_status": "PENDING",
+    "average_order_value": null, "estimated_earnings": null, "giveaway_spend": null, "sales": null,
+    "average_rating": null, "show_clickthrough_rate": null, "buyer_shares_count": null, "buyers_count": null,
+    "distinct_viewers_count": null, "first_time_buyers_count": null, "first_time_giveaway_winners_count": null,
+    "giveaway_orders_count": null, "giveaway_winners_count": null, "max_concurrent_viewers": null, "orders_count": null,
+    "returning_buyers_count": null, "returning_giveaway_winners_count": null, "show_impression_count": null,
+    "stream_minutes": null, "total_views": null
+  },
+
+  "analytics_generated_but_renamed": {
+    "show_id": "11111111-aaaa-4aaa-8aaa-000000000001", "calculation_status": "GENERATED",
+    "peak": 48, "gross": "430.00", "minutes_live": 187
+  },
+
+  "orders_p1": {
+    "data": [
+      {"id": "70001", "url": "https://www.whatnot.com/dashboard/orders/aaaa0001", "status": "completed", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000001",
+       "buyer": {"id": "6789", "username": "cardcollector", "display_name": "Card Collector"},
+       "amounts": {"applied_discount": {"amount": {"amount": "2", "currency": "USD"}, "type": "fixed_price"}, "shipping": {"amount": "5.99", "currency": "USD"}, "subtotal": {"amount": "42", "currency": "USD"}, "tax": {"amount": "3.78", "currency": "USD"}, "total": {"amount": "49.77", "currency": "USD"}},
+       "created_at": "2026-12-01T01:30:00.000Z", "updated_at": "2026-12-01T13:00:00.000Z", "cancelled_at": null},
+      {"id": "70002", "url": "https://www.whatnot.com/dashboard/orders/aaaa0002", "status": "pending_fulfillment", "transaction_type": "giveaway", "show_id": "11111111-aaaa-4aaa-8aaa-000000000001",
+       "buyer": {"id": "6790", "username": "luckywinner", "display_name": "Lucky Winner"},
+       "amounts": {"applied_discount": null, "shipping": {"amount": "0", "currency": "USD"}, "subtotal": {"amount": "0", "currency": "USD"}, "tax": {"amount": "0", "currency": "USD"}, "total": {"amount": "0", "currency": "USD"}},
+       "created_at": "2026-12-01T02:00:00.000Z", "updated_at": "2026-12-01T02:00:05.000Z", "cancelled_at": null}
+    ],
+    "next_cursor": "order-cursor-2"
+  },
+
+  "orders_p2": {
+    "data": [
+      {"id": "70003", "url": null, "status": "cancelled", "transaction_type": "buy_it_now", "show_id": "11111111-aaaa-4aaa-8aaa-000000000002",
+       "buyer": {"id": "6789", "username": "cardcollector", "display_name": "Card Collector"},
+       "amounts": {"applied_discount": null, "shipping": {"amount": "4.50", "currency": "USD"}, "subtotal": {"amount": "12.00", "currency": "USD"}, "tax": {"amount": "1.00", "currency": "USD"}, "total": {"amount": "17.50", "currency": "USD"}},
+       "created_at": "2026-11-10T02:30:00.000Z", "updated_at": "2026-11-10T03:00:00.000Z", "cancelled_at": "2026-11-10T03:00:00.000Z"},
+      {"id": "70004", "url": null, "status": "completed", "transaction_type": "buy_it_now", "show_id": null,
+       "buyer": null,
+       "amounts": {"applied_discount": null, "shipping": {"amount": "4.50", "currency": "USD"}, "subtotal": {"amount": "8.25", "currency": "USD"}, "tax": {"amount": "0.68", "currency": "USD"}, "total": {"amount": "13.43", "currency": "USD"}},
+       "created_at": "2026-11-09T20:00:00.000Z", "updated_at": "2026-11-12T20:00:00.000Z", "cancelled_at": null}
+    ],
+    "next_cursor": null
+  },
+
+  "orders_odd": {
+    "data": [
+      {"id": "70010", "status": "some_new_status", "transaction_type": "mystery_box", "amounts": {"subtotal": {"amount": "5.00", "currency": "EUR"}, "total": "not money"}, "created_at": "2026-12-02T01:00:00.000Z"},
+      {"status": "completed"},
+      null,
+      {"id": "70011", "status": "completed", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000001", "amounts": {"subtotal": {"amount": "7.50", "currency": "USD"}}, "created_at": "2026-12-02T01:05:00.000Z", "updated_at": "2026-12-02T01:05:00.000Z"}
+    ],
+    "next_cursor": null
+  },
+
+  "items_70001": {
+    "data": [
+      {"id": "810001", "order_id": "70001", "product_id": "555", "variant_id": "556", "product_external_id": null, "variant_external_id": null,
+       "purchased_item": {"title": "Sample Box Break Spot 3"}, "quantity": 1, "unit_price": {"amount": "42.00", "currency": "USD"}, "price_includes_tax": false, "shipment_id": null}
+    ],
+    "next_cursor": null
+  },
+
+  "items_empty": {"data": [], "next_cursor": null},
+
+  "error_401": {"type": "unauthenticated", "title": "Unauthenticated", "status": 401, "detail": "A valid seller API token is required."},
+  "error_403_scope": {"type": "missing-scope", "title": "Missing scope", "status": 403, "detail": "The token is missing a required scope.", "required_scopes": ["read:reports"]},
+  "error_404_show": {"type": "show-not-found", "title": "Not found", "status": 404, "detail": "No such show, or it belongs to another seller."},
+  "error_429": {"type": "rate-limited", "title": "Rate limited", "status": 429, "detail": "Rate limit exceeded"},
+
+  "live_orders_1": {
+    "data": [
+      {"id": "71004", "status": "cancelled", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "9.00", "currency": "USD"}}, "created_at": "2026-12-03T17:40:00.000Z", "updated_at": "2026-12-03T17:41:00.000Z", "cancelled_at": "2026-12-03T17:41:00.000Z"},
+      {"id": "71003", "status": "pending_fulfillment", "transaction_type": "giveaway", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "0", "currency": "USD"}}, "created_at": "2026-12-03T17:30:00.000Z", "updated_at": "2026-12-03T17:30:00.000Z", "cancelled_at": null},
+      {"id": "71002", "status": "pending", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "20.00", "currency": "USD"}}, "created_at": "2026-12-03T17:20:00.000Z", "updated_at": "2026-12-03T17:20:00.000Z", "cancelled_at": null},
+      {"id": "71001", "status": "completed", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": {"id": "6789", "username": "cardcollector", "display_name": "Card Collector"}, "amounts": {"subtotal": {"amount": "15.00", "currency": "USD"}}, "created_at": "2026-12-03T17:10:00.000Z", "updated_at": "2026-12-03T17:10:00.000Z", "cancelled_at": null},
+      {"id": "70001", "status": "completed", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000001", "buyer": null, "amounts": {"subtotal": {"amount": "42", "currency": "USD"}}, "created_at": "2026-12-01T01:30:00.000Z", "updated_at": "2026-12-01T13:00:00.000Z", "cancelled_at": null}
+    ],
+    "next_cursor": null
+  },
+
+  "live_orders_2": {
+    "data": [
+      {"id": "71005", "status": "pending_fulfillment", "transaction_type": "buy_it_now", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "30.00", "currency": "USD"}}, "created_at": "2026-12-03T17:50:00.000Z", "updated_at": "2026-12-03T17:50:00.000Z", "cancelled_at": null},
+      {"id": "71003", "status": "pending_fulfillment", "transaction_type": "giveaway", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "0", "currency": "USD"}}, "created_at": "2026-12-03T17:30:00.000Z", "updated_at": "2026-12-03T17:30:00.000Z", "cancelled_at": null},
+      {"id": "71002", "status": "pending_fulfillment", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "20.00", "currency": "USD"}}, "created_at": "2026-12-03T17:20:00.000Z", "updated_at": "2026-12-03T17:51:00.000Z", "cancelled_at": null},
+      {"id": "71001", "status": "cancelled", "transaction_type": "auction", "show_id": "11111111-aaaa-4aaa-8aaa-000000000009", "buyer": null, "amounts": {"subtotal": {"amount": "15.00", "currency": "USD"}}, "created_at": "2026-12-03T17:10:00.000Z", "updated_at": "2026-12-03T17:52:00.000Z", "cancelled_at": "2026-12-03T17:52:00.000Z"}
+    ],
+    "next_cursor": null
+  }
+}

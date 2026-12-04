@@ -1,0 +1,5 @@
+livestream_id,livestream_title,start_time,currency,livestream_impression_count,livestream_clickthrough_rate,sales,estimated_earnings,orders_count,average_order_value,giveaway_orders_count,giveaway_spend,buyers_count,first_time_buyers_count,returning_buyers_count,giveaway_winners_count,first_time_giveaway_winners_count,returning_giveaway_winners_count,buyer_shares_count,stream_minutes,max_concurrent_viewers,total_views,distinct_viewers_count,average_rating
+show-aaa-111,Sample Box Break Friday,2026-11-14T01:00:30.000Z,USD,4100,2.75,310.50,270.10,18,17.25,1,4.50,12,3,9,1,0,1,2,165,41,520,260,4.8
+show-eee-555,Sample Quiet Night,2026-11-20T02:00:00.000Z,USD,900,,0.00,0.00,0,,0,0.00,0,0,0,0,0,0,0,120,6,40,31,
+show-fff-666,Sample Broken Row,2026-11-21T02:00:00.000Z,USD,900,1.5,10.00,8.00,1,10.00,0,0.00,1,0,1,0,0,0,0,about two hours,6,40,31,
+,Sample No Id,2026-11-21T02:00:00.000Z,USD,900,1.5,10.00,8.00,1,10.00,0,0.00,1,0,1,0,0,0,0,60,6,40,31,

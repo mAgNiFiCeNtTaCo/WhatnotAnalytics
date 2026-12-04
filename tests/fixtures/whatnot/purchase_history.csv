@@ -1,0 +1,2 @@
+Order ID,Order numeric ID,Buyer,Seller,Product name,Product description,Product category,Processed date,Order status,Order style,Sold price,Quantity,Subtotal,Shipping price,Taxes,Taxes currency,Customs,Credits applied,Total
+ord-p1,810001,samplebuyer,sampleseller,Sample Booster Box,Made-up item,Trading Card Games,2026-11-10 20:00:00,Completed,Direct_order,90.00,1,90.00,5.00,7.80,USD,0.00,0.00,102.80

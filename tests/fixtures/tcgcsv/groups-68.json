@@ -1,0 +1,25 @@
+{
+ "totalItems": 2,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "groupId": 24834,
+   "name": "OP18: The Dominance of God Release Event Cards",
+   "abbreviation": "OP18 RE",
+   "isSupplemental": false,
+   "publishedOn": "2026-11-13T00:00:00",
+   "modifiedOn": "2026-12-02T16:57:07.48",
+   "categoryId": 68
+  },
+  {
+   "groupId": 24820,
+   "name": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
+   "abbreviation": "EB05",
+   "isSupplemental": false,
+   "publishedOn": "2026-10-30T00:00:00",
+   "modifiedOn": "2026-12-03T15:35:07.33",
+   "categoryId": 68
+  }
+ ]
+}

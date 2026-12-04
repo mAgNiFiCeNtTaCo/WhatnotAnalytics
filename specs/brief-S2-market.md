@@ -1,0 +1,15 @@
+STATION S2: Market prices, NewsBot calendar, calendar rules, Google Trends import and the daily run.
+Your brief file: D:\ClaudeProjects\WhatnotAnalytics\specs\brief-S2-market.md
+First read D:\ClaudeProjects\WhatnotAnalytics\specs\_build_common.md and follow it.
+
+You own (CONTRACT.md section 1, row S2): wna\collect\tcgcsv.py, wna\collect\newsbot.py, wna\collect\calendar.py, wna\importers\trends_csv.py, wna\run.py, their tests and fixtures.
+
+Build exactly what CONTRACT.md section 2 says for S2:
+1. wna\collect\tcgcsv.py: daily sync (last-updated.txt check, groups, products with kind and is_sealed classification, prices for recent groups of Yu-Gi-Oh 2, Pokemon 3, One Piece 68) and the resumable weekly archive backfill since 2024-02-08 using py7zr. TCGCSV rules and layout: research\C-signals.md section 1b, https://tcgcsv.com/docs and /faq (read them). Reuse ideas from D:\ClaudeProjects\YGOMath\ygomath\prices.py (Fetcher, product classification) and YGOMath\research\prices.md, read only. You MAY make a few real polite requests to tcgcsv.com during development (it is free and allowed: own User-Agent, 100 ms gaps): download ONE archive to look at its layout, and a couple of group and product listings, then build small fixture files from them. Do not run the full backfill: the orchestrator runs it.
+2. wna\collect\newsbot.py: read Yugioh_NewsBot's database READ ONLY via db.connect_newsbot_ro() and copy releases, banlist date and tournaments into events. Table and column names: the owner's local research notes section 1.2. Tests use a small fixture database you build (set WNA_NEWSBOT_DB to it), never the live one.
+3. wna\collect\calendar.py: rule events (holidays on their real date, shopping days, tax refund season, paydays, Social Security Wednesdays, Whatnot promo days 2026-11-27 to 2026-11-30), Pokemon and One Piece releases from tcg_groups.published_on, and add_owner_event / delete_owner_event. Check holiday dates against https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/ once.
+4. wna\importers\trends_csv.py: detect, preview, commit for Google Trends CSV files (both layouts, daily/weekly/monthly rows, less-than-1 values, term to game mapping), same result shape as CONTRACT.md section 2. Make fixture files by hand in the real export layouts.
+5. wna\run.py: the daily run entry point (python -m wna.run with --only, --backfill, --quiet), lock file, below-normal priority, isolated collectors, collect.log, and collect_all for the server. The Whatnot collector (wna.collect.whatnot.sync) is written by S1 at the same time: import it lazily and treat an ImportError as a failed source.
+6. Tests: good replies, empty replies, changed shapes, failures (404, 500, timeouts), last-updated unchanged (no work), archive resume after an interrupted run, the same archive never downloaded twice, NewsBot missing or with an unexpected table layout, DST-sensitive dates, Trends files good and bad, run.py with one collector failing.
+
+Report file: specs\REPORT-S2.md.

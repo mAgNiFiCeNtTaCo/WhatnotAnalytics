@@ -1,0 +1,159 @@
+{
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 712093,
+   "lowPrice": 17.15,
+   "midPrice": 23.7,
+   "highPrice": 39.99,
+   "marketPrice": 20.83,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712094,
+   "lowPrice": 185.95,
+   "midPrice": 200.0,
+   "highPrice": 450.0,
+   "marketPrice": 191.68,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712096,
+   "lowPrice": 979.6,
+   "midPrice": 1201.98,
+   "highPrice": 1650.0,
+   "marketPrice": 1024.27,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712097,
+   "lowPrice": 10.0,
+   "midPrice": 44.79,
+   "highPrice": 100.49,
+   "marketPrice": 42.54,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712098,
+   "lowPrice": 799.99,
+   "midPrice": 999.0,
+   "highPrice": 1534.89,
+   "marketPrice": 815.88,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712099,
+   "lowPrice": 5.0,
+   "midPrice": 7.09,
+   "highPrice": 11.0,
+   "marketPrice": 6.21,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712100,
+   "lowPrice": 22.0,
+   "midPrice": 30.98,
+   "highPrice": 69.89,
+   "marketPrice": 30.79,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712101,
+   "lowPrice": 28.03,
+   "midPrice": 34.6,
+   "highPrice": 51.96,
+   "marketPrice": 32.24,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712102,
+   "lowPrice": 70.0,
+   "midPrice": 85.0,
+   "highPrice": 275.69,
+   "marketPrice": 76.7,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712103,
+   "lowPrice": 698.76,
+   "midPrice": 899.99,
+   "highPrice": 1200.0,
+   "marketPrice": 698.96,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 712104,
+   "lowPrice": 128.0,
+   "midPrice": 155.0,
+   "highPrice": 400.0,
+   "marketPrice": 142.13,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 728048,
+   "lowPrice": 0.01,
+   "midPrice": 0.2,
+   "highPrice": 1.75,
+   "marketPrice": 0.13,
+   "directLowPrice": 0.14,
+   "subTypeName": "Reverse Holofoil"
+  },
+  {
+   "productId": 728048,
+   "lowPrice": 0.01,
+   "midPrice": 0.15,
+   "highPrice": 2.34,
+   "marketPrice": 0.1,
+   "directLowPrice": 0.01,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 728049,
+   "lowPrice": 0.01,
+   "midPrice": 0.15,
+   "highPrice": 2.0,
+   "marketPrice": 0.12,
+   "directLowPrice": 0.01,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 728049,
+   "lowPrice": 0.03,
+   "midPrice": 0.2,
+   "highPrice": 1.75,
+   "marketPrice": 0.15,
+   "directLowPrice": 0.15,
+   "subTypeName": "Reverse Holofoil"
+  },
+  {
+   "productId": 728061,
+   "lowPrice": 285.0,
+   "midPrice": 328.99,
+   "highPrice": 1840.63,
+   "marketPrice": 300.31,
+   "directLowPrice": 278.69,
+   "subTypeName": "Holofoil"
+  },
+  {
+   "productId": 728062,
+   "lowPrice": 198.0,
+   "midPrice": 224.25,
+   "highPrice": 9999.0,
+   "marketPrice": 210.85,
+   "directLowPrice": 223.51,
+   "subTypeName": "Holofoil"
+  }
+ ]
+}

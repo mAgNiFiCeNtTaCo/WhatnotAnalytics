@@ -1,0 +1,34 @@
+{
+ "status": "not_enough_data",
+ "need_days": 21,
+ "message": "There are only 2 streams so far. About 21 more days of streams are needed before the app can say what is usual.",
+ "estimate": true,
+ "sources": [],
+ "generated_at": "2026-12-03T21:00:00Z",
+ "headline": "Not enough data yet: about 21 more days needed.",
+ "category": {
+  "status": "not_enough_data",
+  "need_days": 21,
+  "verdict": null,
+  "score_z": null,
+  "change_pct": null,
+  "confidence": null,
+  "week_start": "2026-11-30",
+  "sentence": "",
+  "parts": []
+ },
+ "me": {
+  "status": "not_enough_data",
+  "need_days": 21,
+  "verdict": null,
+  "metrics": {},
+  "recent_show_ids": [],
+  "sentence": ""
+ },
+ "who": {
+  "answer": "unknown",
+  "sentence": "Not enough data yet to say whether it is your streams or the category."
+ },
+ "best_time": null,
+ "next_bump": null
+}

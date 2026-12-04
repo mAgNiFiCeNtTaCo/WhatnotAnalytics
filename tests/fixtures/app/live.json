@@ -1,0 +1,63 @@
+{
+ "status": "ok",
+ "need_days": null,
+ "message": null,
+ "estimate": false,
+ "sources": [
+  {
+   "source": "whatnot_api",
+   "label": "Whatnot Seller API (your shows and orders)",
+   "last_updated": "2026-12-03T20:05:00Z",
+   "stale_since": null
+  }
+ ],
+ "generated_at": "2026-12-03T21:00:00Z",
+ "token": true,
+ "live": true,
+ "show": {
+  "show_id": "s26",
+  "title": "Friday night Yu-Gi-Oh",
+  "started_at": "2026-12-03T20:10:00Z"
+ },
+ "orders": [
+  {
+   "order_id": "o1",
+   "created_at": "2026-12-03T20:16:10Z",
+   "status": "pending_fulfillment",
+   "transaction_type": "auction",
+   "subtotal_cents": 1400
+  },
+  {
+   "order_id": "o2",
+   "created_at": "2026-12-03T20:21:44Z",
+   "status": "pending_fulfillment",
+   "transaction_type": "buy_it_now",
+   "subtotal_cents": 1000
+  },
+  {
+   "order_id": "o3",
+   "created_at": "2026-12-03T20:30:02Z",
+   "status": "pending",
+   "transaction_type": "giveaway",
+   "subtotal_cents": 0
+  },
+  {
+   "order_id": "o4",
+   "created_at": "2026-12-03T20:41:37Z",
+   "status": "pending_fulfillment",
+   "transaction_type": "auction",
+   "subtotal_cents": 2300
+  }
+ ],
+ "paid_count": 3,
+ "paid_cents": 4700,
+ "giveaways": 1,
+ "checked_at": "2026-12-03T20:59:45Z",
+ "error": null,
+ "minutes_in": 50,
+ "usual_at_this_point": {
+  "sales_count_median": 9,
+  "sales_cents_median": 14800,
+  "shows": 14
+ }
+}

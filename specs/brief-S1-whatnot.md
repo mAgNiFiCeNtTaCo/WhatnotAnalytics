@@ -1,0 +1,13 @@
+STATION S1: Whatnot collector and Whatnot file importers.
+Your brief file: D:\ClaudeProjects\WhatnotAnalytics\specs\brief-S1-whatnot.md
+First read D:\ClaudeProjects\WhatnotAnalytics\specs\_build_common.md and follow it.
+
+You own (CONTRACT.md section 1, row S1): wna\collect\whatnot.py, wna\importers\__init__.py (the registry), wna\importers\whatnot_csv.py, tests\test_whatnot_*.py, tests\fixtures\whatnot\.
+
+Build exactly what CONTRACT.md section 2 says for S1:
+1. wna\collect\whatnot.py: token_status, set_token, clear_token, sync (shows of every status, show analytics with retries until GENERATED for 7 days, orders with resumable paging, order items), and the LivePoller class. Source name whatnot_api. Facts about the API (endpoints, fields, paging with next_cursor, 10 req/s limit, 429 Retry-After, 403 missing-scope with required scopes, calculation_status) are in research\A-whatnot.md section 1 and on https://developers.whatnot.com (you may read the public docs pages, politely, to get field names right; do not call the API itself). Copy safety ideas from D:\ClaudeProjects\Whatnot_Borders\alerts.py (read the code only: whatnot_get, _NoRedirect, _load_token, set_token, PAID and DROPPED statuses). Never open that project's data folder.
+2. wna\importers\__init__.py registry (detect, preview, commit dispatching by kind; Google Trends files go to wna.importers.trends_csv, written by station S2 at the same time: import it lazily inside the functions so your code works before S2 finishes).
+3. wna\importers\whatnot_csv.py: kinds whatnot_weekly, whatnot_show_report, whatnot_livestreams_report. Dry-run preview, duplicate skipping by Ledger Transaction ID, different header spellings and encodings, refunds and cancelled orders, raw file kept by sha256, shows upserted from weekly rows. Read D:\ClaudeProjects\Card_Business\app\whatnot_import.py and docs\WHATNOT_EXPORTS.md (read only) for header aliases. Make realistic fixture files by hand (made-up order ids, titles like Sample Box Break, no real buyer names).
+4. Tests with saved API replies: normal paging, empty lists, a changed shape (missing fields, unknown status), 429 then success, 401, 403 missing-scope, network failure, a show whose analytics are not yet GENERATED, resume after a crash half way, no token. Import tests: good weekly file, the capitals header spelling, UTF-16 and cp1252 files, a file with bad rows, the same file twice (all duplicates), a renamed copy of the same file, refunds and cancellations, an unknown CSV (refused with a plain message). Inject a fake fetcher (the Fetcher class accepts an opener) so no test touches the network.
+
+Report file: specs\REPORT-S1.md.

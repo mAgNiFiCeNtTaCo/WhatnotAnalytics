@@ -1,0 +1,3556 @@
+{
+ "status": "ok",
+ "need_days": null,
+ "message": null,
+ "estimate": true,
+ "sources": [
+  {
+   "source": "whatnot_api",
+   "label": "Whatnot Seller API (your shows and orders)",
+   "last_updated": "2026-12-03T20:05:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "tcgcsv_daily",
+   "label": "TCGplayer prices (TCGCSV)",
+   "last_updated": "2026-12-03T20:06:10Z",
+   "stale_since": null
+  },
+  {
+   "source": "google_trends",
+   "label": "Google Trends files you imported",
+   "last_updated": "2026-10-20T15:00:00Z",
+   "stale_since": "2026-11-24T15:00:00Z"
+  },
+  {
+   "source": "notes",
+   "label": "Your category notes",
+   "last_updated": "2026-12-02T01:10:00Z",
+   "stale_since": null
+  },
+  {
+   "source": "newsbot",
+   "label": "Yugioh_NewsBot calendar (sets, banlist, tournaments)",
+   "last_updated": "2026-12-03T20:05:30Z",
+   "stale_since": null
+  },
+  {
+   "source": "calendar",
+   "label": "Holidays, paydays and other calendar rules",
+   "last_updated": "2026-12-01T20:05:00Z",
+   "stale_since": null
+  }
+ ],
+ "generated_at": "2026-12-03T21:00:00Z",
+ "series": [
+  {
+   "key": "price_index_yugioh",
+   "label": "Yu-Gi-Oh sealed price index",
+   "game": "yugioh",
+   "unit": "index",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 100.0
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 101.01
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 101.96
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 102.8
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 103.49
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 103.99
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 104.27
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 104.32
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 104.14
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 103.74
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 103.15
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 102.41
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 101.56
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 100.65
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 99.74
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 98.89
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 98.15
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 97.56
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 97.16
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 96.98
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 97.03
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 97.31
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 97.81
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 98.5
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 99.34
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 100.29
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 101.3
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 102.31
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 103.26
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 104.1
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 105.57
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 105.62
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 105.44
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 105.04
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 104.45
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 103.71
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 102.86
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 101.95
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 101.04
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 100.19
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 99.45
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 98.86
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 98.46
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 98.28
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 98.33
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 98.61
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 99.11
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 99.8
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 100.64
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 101.59
+    }
+   ]
+  },
+  {
+   "key": "price_heat_yugioh",
+   "label": "Yu-Gi-Oh price heat",
+   "game": "yugioh",
+   "unit": "pct",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": -2.12
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": -2.99
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": -3.18
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": -2.63
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": -1.49
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 0.0
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 1.49
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 2.63
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 3.18
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 2.99
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 2.12
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 0.77
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": -0.77
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": -2.12
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": -2.99
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": -3.18
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": -2.63
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": -1.49
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 0.0
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 1.49
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 2.63
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 3.18
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 0.77
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": -0.77
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": -2.12
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": -2.99
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": -3.18
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": -2.63
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": -1.49
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": -0.0
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 1.49
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 2.63
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 3.18
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 2.99
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 2.12
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 0.77
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": -0.77
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": -2.12
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": -2.99
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": -3.18
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": -2.63
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": -1.49
+    }
+   ]
+  },
+  {
+   "key": "breadth_yugioh",
+   "label": "Yu-Gi-Oh share of products rising",
+   "game": "yugioh",
+   "unit": "pct",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 50.0
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 59.73
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 66.37
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 36.4
+    }
+   ]
+  },
+  {
+   "key": "price_index_pokemon",
+   "label": "Pokemon sealed price index",
+   "game": "pokemon",
+   "unit": "index",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 105.76
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 105.09
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 104.15
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 103.03
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 101.8
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 100.57
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 99.45
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 98.51
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 97.84
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 97.5
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 97.55
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 98.0
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 98.85
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 100.09
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 101.66
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 103.5
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 105.52
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 107.65
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 109.78
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 111.8
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 113.64
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 115.21
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 116.45
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 117.3
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 117.75
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 117.8
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 117.46
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 116.79
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 115.85
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 114.73
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 111.15
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 110.21
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 109.54
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 109.2
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 109.25
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 109.7
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 110.55
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 111.79
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 113.36
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 115.2
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 117.22
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 119.35
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 121.48
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 123.5
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 125.34
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 126.91
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 128.15
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 129.0
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 129.45
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 129.5
+    }
+   ]
+  },
+  {
+   "key": "price_heat_pokemon",
+   "label": "Pokemon price heat",
+   "game": "pokemon",
+   "unit": "pct",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 5.24
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 3.71
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 1.34
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": -1.34
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": -3.71
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": -5.24
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": -5.56
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": -4.61
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": -2.6
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 0.0
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 2.6
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 4.61
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 5.56
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 5.24
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 3.71
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 1.34
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": -1.34
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": -3.71
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": -5.24
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": -5.56
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": -4.61
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": -2.6
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 4.61
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 5.56
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 5.24
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 3.71
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 1.34
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": -1.34
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": -3.71
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": -5.24
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": -5.56
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": -4.61
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": -2.6
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 0.0
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 2.6
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 4.61
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 5.56
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 5.24
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 3.71
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 1.34
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": -1.34
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": -3.71
+    }
+   ]
+  },
+  {
+   "key": "breadth_pokemon",
+   "label": "Pokemon share of products rising",
+   "game": "pokemon",
+   "unit": "pct",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 33.63
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 40.27
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 50.0
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 55.07
+    }
+   ]
+  },
+  {
+   "key": "price_index_onepiece",
+   "label": "One Piece sealed price index",
+   "game": "onepiece",
+   "unit": "index",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 102.24
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 102.91
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 103.36
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 103.52
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 103.4
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 103.0
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 102.31
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 101.4
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 100.28
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 99.04
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 97.72
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 96.4
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 95.16
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 94.04
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 93.13
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 92.44
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 92.04
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 91.92
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 92.08
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 92.53
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 93.2
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 94.08
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 95.08
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 96.16
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 97.24
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 98.24
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 99.12
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 99.79
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 100.24
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 100.4
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 100.28
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 99.88
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 99.19
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 98.28
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 97.16
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 95.92
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 94.6
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 93.28
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 92.04
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 90.92
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 90.01
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 89.32
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 88.92
+    }
+   ]
+  },
+  {
+   "key": "price_heat_onepiece",
+   "label": "One Piece price heat",
+   "game": "onepiece",
+   "unit": "pct",
+   "estimate": true,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 3.97
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 3.74
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 2.65
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 0.96
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": -0.96
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": -2.65
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": -3.74
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": -3.97
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": -3.29
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": -1.86
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": -0.0
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 1.86
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 3.29
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 3.97
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 3.74
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 2.65
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 0.96
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": -0.96
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": -2.65
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": -3.74
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": -3.97
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": -3.29
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": -1.86
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 0.0
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 1.86
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 3.29
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 3.97
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 3.74
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 2.65
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 0.96
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": -0.96
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": -2.65
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": -3.74
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": -3.97
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": -3.29
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": -1.86
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": -0.0
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 1.86
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 3.29
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 3.97
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 3.74
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 2.65
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 0.96
+    }
+   ]
+  },
+  {
+   "key": "breadth_onepiece",
+   "label": "One Piece share of products rising",
+   "game": "onepiece",
+   "unit": "pct",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 55.07
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 44.93
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 36.4
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 32.18
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 33.63
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 40.27
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 50.0
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 59.73
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 66.37
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 67.82
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 63.6
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 55.07
+    }
+   ]
+  },
+  {
+   "key": "trends_yugioh",
+   "label": "Yu-Gi-Oh search interest",
+   "game": "yugioh",
+   "unit": "index",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 48.0
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 51.25
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 54.06
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 56.06
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 56.96
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 56.66
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 55.18
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 52.74
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 49.65
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 46.35
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 43.26
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 40.82
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 39.34
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 39.04
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 39.94
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 41.94
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 44.75
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 48.0
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 51.25
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 54.06
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 56.06
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 56.96
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 56.66
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 55.18
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 52.74
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 49.65
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 46.35
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 43.26
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 40.82
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 39.34
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 39.04
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 39.94
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 41.94
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 44.75
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 48.0
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 51.25
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 54.06
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 56.06
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 56.96
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 56.66
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 55.18
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 52.74
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 49.65
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 46.35
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 43.26
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 40.82
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "trends_pokemon",
+   "label": "Pokemon search interest",
+   "game": "pokemon",
+   "unit": "index",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 86.66
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 85.18
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 82.74
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 79.65
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 76.35
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 73.26
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 70.82
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 69.34
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 69.04
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 69.94
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 71.94
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 74.75
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 78.0
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 81.25
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 84.06
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 86.06
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 86.96
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 86.66
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 85.18
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 82.74
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 79.65
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 76.35
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 73.26
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 70.82
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 69.34
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 69.04
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 69.94
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 71.94
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 74.75
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 78.0
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 81.25
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 84.06
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 86.06
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 86.96
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 86.66
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 85.18
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 82.74
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 79.65
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 76.35
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 73.26
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 70.82
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 69.34
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 69.04
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 69.94
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 71.94
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 74.75
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "trends_onepiece",
+   "label": "One Piece search interest",
+   "game": "onepiece",
+   "unit": "index",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 14.82
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 13.34
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 13.04
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 13.94
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 15.94
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 18.75
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 22.0
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 25.25
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 28.06
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 30.06
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 30.96
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 30.66
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 29.18
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 26.74
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 23.65
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 20.35
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 17.26
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 14.82
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 13.34
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 13.04
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 13.94
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 15.94
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 18.75
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 22.0
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 25.25
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 28.06
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 30.06
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 30.96
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 30.66
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 29.18
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 26.74
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 23.65
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 20.35
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 17.26
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 14.82
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 13.34
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 13.04
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 13.94
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 15.94
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 18.75
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 22.0
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 25.25
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 28.06
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 30.06
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 30.96
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 30.66
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "trends_sports",
+   "label": "Sports cards search interest",
+   "game": "sports",
+   "unit": "index",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": 55.0
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": 58.25
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": 61.06
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": 63.06
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": 63.96
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": 63.66
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": 62.18
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": 59.74
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": 56.65
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": 53.35
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": 50.26
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": 47.82
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": 46.34
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": 46.04
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": 46.94
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": 48.94
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": 51.75
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": 55.0
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": 58.25
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": 61.06
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": 63.06
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": 63.96
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 63.66
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 62.18
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 59.74
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 56.65
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 53.35
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 50.26
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 47.82
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 46.34
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 46.04
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 46.94
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 48.94
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": 51.75
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": 55.0
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 58.25
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 61.06
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 63.06
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 63.96
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 63.66
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 62.18
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 59.74
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 56.65
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 53.35
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 50.26
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 47.82
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "notes_live_shows_yugioh",
+   "label": "Yu-Gi-Oh shows live (your notes)",
+   "game": "yugioh",
+   "unit": "count",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": null
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": null
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 27.67
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 27.67
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 32.0
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 36.33
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 32.0
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 27.67
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 27.67
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 32.0
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 36.33
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 36.33
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 32.0
+    }
+   ]
+  },
+  {
+   "key": "notes_top_viewers_yugioh",
+   "label": "Top Yu-Gi-Oh viewer count (your notes)",
+   "game": "yugioh",
+   "unit": "count",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": null
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": null
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": null
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": null
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 410.0
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": 495.6
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 462.9
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 357.1
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 410.0
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 495.6
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 462.9
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 357.1
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 324.4
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 410.0
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 495.6
+    }
+   ]
+  },
+  {
+   "key": "my_impressions_per_hour",
+   "label": "Your tile impressions per hour live",
+   "game": "yugioh",
+   "unit": "count",
+   "estimate": false,
+   "points": [
+    {
+     "week_start": "2025-12-08",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-15",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-22",
+     "value": null
+    },
+    {
+     "week_start": "2025-12-29",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-05",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-12",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-19",
+     "value": null
+    },
+    {
+     "week_start": "2026-01-26",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-02-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-02",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-09",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-16",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-23",
+     "value": null
+    },
+    {
+     "week_start": "2026-03-30",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-06",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-13",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-20",
+     "value": null
+    },
+    {
+     "week_start": "2026-04-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-04",
+     "value": null
+    },
+    {
+     "week_start": "2026-05-11",
+     "value": 2026.08
+    },
+    {
+     "week_start": "2026-05-18",
+     "value": 1863.92
+    },
+    {
+     "week_start": "2026-05-25",
+     "value": 1740.15
+    },
+    {
+     "week_start": "2026-06-01",
+     "value": 1713.65
+    },
+    {
+     "week_start": "2026-06-08",
+     "value": 1797.73
+    },
+    {
+     "week_start": "2026-06-15",
+     "value": 1954.0
+    },
+    {
+     "week_start": "2026-06-22",
+     "value": 2110.27
+    },
+    {
+     "week_start": "2026-06-29",
+     "value": 2194.35
+    },
+    {
+     "week_start": "2026-07-06",
+     "value": 2167.85
+    },
+    {
+     "week_start": "2026-07-13",
+     "value": 2044.08
+    },
+    {
+     "week_start": "2026-07-20",
+     "value": 1881.92
+    },
+    {
+     "week_start": "2026-07-27",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-03",
+     "value": null
+    },
+    {
+     "week_start": "2026-08-10",
+     "value": 1815.73
+    },
+    {
+     "week_start": "2026-08-17",
+     "value": 1972.0
+    },
+    {
+     "week_start": "2026-08-24",
+     "value": 2128.27
+    },
+    {
+     "week_start": "2026-08-31",
+     "value": 2212.35
+    },
+    {
+     "week_start": "2026-09-07",
+     "value": 2185.85
+    },
+    {
+     "week_start": "2026-09-14",
+     "value": 2062.08
+    },
+    {
+     "week_start": "2026-09-21",
+     "value": null
+    },
+    {
+     "week_start": "2026-09-28",
+     "value": 1776.15
+    },
+    {
+     "week_start": "2026-10-05",
+     "value": 1749.65
+    },
+    {
+     "week_start": "2026-10-12",
+     "value": 1833.73
+    },
+    {
+     "week_start": "2026-10-19",
+     "value": 1990.0
+    },
+    {
+     "week_start": "2026-10-26",
+     "value": 2146.27
+    },
+    {
+     "week_start": "2026-11-02",
+     "value": 2230.35
+    },
+    {
+     "week_start": "2026-11-09",
+     "value": 2203.85
+    },
+    {
+     "week_start": "2026-11-16",
+     "value": 2080.08
+    },
+    {
+     "week_start": "2026-11-23",
+     "value": 1917.92
+    },
+    {
+     "week_start": "2026-11-30",
+     "value": 1794.15
+    }
+   ]
+  }
+ ],
+ "notes_by_hour": [
+  {
+   "weekday": 1,
+   "hour": 19,
+   "live_shows_median": 30,
+   "top_viewers_median": 380,
+   "notes": 4
+  },
+  {
+   "weekday": 3,
+   "hour": 20,
+   "live_shows_median": 34.5,
+   "top_viewers_median": 455,
+   "notes": 6
+  },
+  {
+   "weekday": 4,
+   "hour": 19,
+   "live_shows_median": 41,
+   "top_viewers_median": 610,
+   "notes": 5
+  },
+  {
+   "weekday": 5,
+   "hour": 14,
+   "live_shows_median": 27,
+   "top_viewers_median": null,
+   "notes": 2
+  },
+  {
+   "weekday": 6,
+   "hour": 18,
+   "live_shows_median": 36,
+   "top_viewers_median": 520,
+   "notes": 3
+  }
+ ]
+}
