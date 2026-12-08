@@ -198,10 +198,10 @@ class Export(unittest.TestCase):
 
     def test_every_export_is_a_clean_table(self):
         self.assertEqual(export.NAMES, ("shows", "orders", "category_weekly", "price_index", "trends", "notes",
-                                        "besttimes", "forecast", "events"))
+                                        "besttimes", "forecast", "events", "market", "months"))
         for name in export.NAMES:
             headers, rows = export.table(self.conn, name, fd.NOW)
-            self.assertTrue(rows, name)
+            self.assertTrue(rows or name == "market", name)   # market: filled in test_market.py
             self.assertEqual(len(set(headers)), len(headers), name)
             for row in rows:
                 self.assertEqual(len(row), len(headers), name)

@@ -243,7 +243,7 @@
         el("span", { class: "sw h4" }), el("span", { class: "sw h5" })),
       el("span", { class: "legitem" }, "higher score"),
       el("span", { class: "legitem" }, el("span", { class: "sw hnone" }), "no data"),
-      el("span", { class: "legitem" }, el("span", { class: "sw h3 fewsw" }), "only 1-2 shows: less sure"));
+      el("span", { class: "legitem" }, el("span", { class: "sw h3 fewsw" }), opts.fewLabel || "only 1-2 shows: less sure"));
     wrap.appendChild(lg);
     wrap.appendChild(plot);
 

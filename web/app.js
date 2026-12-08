@@ -8,7 +8,7 @@
   var S = { status: null, tz: "America/Chicago", phone: false, tab: null, timer: null };
 
   var TABS = [
-    ["overview", "Overview"], ["category", "Category"], ["me", "Me vs category"], ["besttimes", "Best times"],
+    ["overview", "Overview"], ["market", "All sellers"], ["category", "Category"], ["me", "Me vs category"], ["besttimes", "Best times"], ["months", "Months"],
     ["products", "Products"], ["future", "Future"], ["live", "Live"], ["notes", "Notes"], ["import", "Import"],
     ["settings", "Settings"]
   ];
@@ -224,7 +224,7 @@
     // who
     grid.appendChild(card({ title: "Me or the category?", sources: false,
       body: el("div", null, el("p", { class: "lead", text: who.sentence || "Not enough data yet to say." }),
-        d.best_time ? el("p", null, el("strong", { text: "Your best time so far: " }), (d.best_time.label || slot(d.best_time.weekday, d.best_time.hour)) + (isNum(d.best_time.shows) ? " (from " + d.best_time.shows + " streams there)" : ""))
+        d.best_hours ? el("p", { text: d.best_hours }) : d.best_time ? el("p", null, el("strong", { text: "Your best time so far: " }), (d.best_time.label || slot(d.best_time.weekday, d.best_time.hour)) + (isNum(d.best_time.shows) ? " (from " + d.best_time.shows + " streams there)" : ""))
           : el("p", { class: "muted", text: d.best_time_note ? "Best time so far: " + d.best_time_note.charAt(0).toLowerCase() + d.best_time_note.slice(1) : "Best time: no data yet." }),
         d.next_bump ? el("p", null, el("strong", { text: "Next likely bump: " }), d.next_bump.title + " (" + (KIND_LABEL[d.next_bump.kind] || d.next_bump.kind) + ", " + day(d.next_bump.date, true) + ")") : el("p", { class: "muted", text: "Next bump: nothing on the calendar yet." })) }));
 
@@ -395,46 +395,152 @@
     grid.appendChild(el("p", { class: "muted wide" }, "Orders as a file: ", exportLink("orders", "Export orders CSV"), " (no buyer names are ever stored)."));
   }
 
-  /* ---------------------------------------------------------------- Best times */
-  function besttimes(d) {
-    main.appendChild(heading("Best times", "From your own streams. Slots you have never streamed say \"no data\", not 0."));
+  /* ---------------------------------------------------------------- All sellers */
+  function market(d) {
+    main.appendChild(heading("All Yu-Gi-Oh sellers on Whatnot", "Sales across the whole category, as counted by Weftify. It does not see every sale."));
     var n = notice(d);
-    if (n) main.appendChild(n);
-    var top = d.top || [];
-    if (top.length) {
-      main.appendChild(el("div", { class: "tiles" }, top.map(function (t, i) {
-        return tile(["Best slot so far", "Second", "Third"][i] || "Also good", t.label || slot(t.weekday, t.hour), isNum(t.score) ? "score " + money(t.score) + " an hour" + (isNum(t.shows) ? ", from " + t.shows + " streams" : "") : null);
-      }).reduce(function (f, t) { f.appendChild(t); return f; }, document.createDocumentFragment())));
-    } else if (d.status === "ok" && d.top_note) {
-      main.appendChild(el("div", { class: "notice" }, el("strong", { text: "No best time yet. " }), d.top_note));
+    if (n) { main.appendChild(n); main.appendChild(sourceLine(pick(d.sources, ["weftify"]))); return; }
+    var y = d.yugioh, p = d.period, src = pick(d.sources, ["weftify"]);
+    if (p.old) {
+      main.appendChild(el("div", { class: "notice" }, el("strong", { text: "These numbers are for " + p.label + ". " }),
+        "They cannot show whether the category is slow this week. The app looks for newer ones every day."));
+    } else {
+      main.appendChild(el("p", { class: "muted", text: "Numbers for " + p.label + "." }));
     }
-    if (isNum(d.length_estimated_left_out) && d.length_estimated_left_out > 0 && d.status === "ok") {
-      main.appendChild(el("p", { class: "muted", text: d.length_estimated_left_out + " stream" + (d.length_estimated_left_out === 1 ? "" : "s") +
-        " known only from an imported file " + (d.length_estimated_left_out === 1 ? "is" : "are") + " counted on the map but not scored: a file does not say how long a stream ran, so its sales per hour would be a guess." }));
-    }
-    var cells = d.cells || [];
-    main.appendChild(card({ title: "Weekday and hour heat map", wide: true,
-      caption: "Further along the colour scale = better sales per hour in that slot (the middle value of your streams there, pulled toward your overall middle). " +
-        "A slot needs 3 streams to be called a best time; slots with 1-2 are dotted and not ranked. Your notes change a score only once a slot has 3 notes, and by no more than 30% down (crowded) or 40% up (quiet).",
-      body: C.heatmap({ cells: cells, hourLabel: hourLabel, label: "Best times heat map",
+    main.appendChild(el("div", { class: "tiles" },
+      tile("Category sales a day", money(y.sales_per_day_cents), money(y.sales_cents) + " in " + y.days + " days"),
+      tile("Sellers with a sale", nf(y.sellers), nf(y.paid_units) + " items sold"),
+      tile("Average sale", money(y.avg_sale_cents), "per item"),
+      tile("Average seller, per hour live", money(y.per_live_seller_hour_cents), "estimate")));
+    var grid = el("div", { class: "grid" });
+    main.appendChild(grid);
+
+    var r = d.recent;
+    var mine = (d.my_shows || []).slice(0, 12);       // newest first
+    grid.appendChild(card({ title: "Your streams beside an average seller", wide: true, estimate: true,
+      caption: (r ? "Last " + r.days + " days: you sold " + money(r.sales_cents) + " in " + nf(r.shows) + " stream" + (r.shows === 1 ? "" : "s") +
+        ". An average seller live in the same weekday hours sold about " + money(r.average_seller_cents) + " (" + p.label + "). " : "") +
+        "A few big sellers can pull that average up.",
+      body: mine.length ? C.table(["When", "You vs average", "Yours", "Average seller", "Stream"], mine.map(function (x) {
+        return [x.started_local.split(",")[0], isNum(x.pct_of_average) ? nf(x.pct_of_average) + "%" : null, money(x.sales_cents),
+          isNum(x.average_seller_cents) ? money(x.average_seller_cents) : null,
+          el("span", null, x.title || "(no title)", x.same_dates ? badge("same dates", "") : null)];
+      }), { num: [0, 1, 1, 1, 0], cls: "wide" }) : el("p", { class: "nodata", text: "No streams with sales numbers yet." }),
+      sources: d.sources }));
+
+    grid.appendChild(card({ title: "When Yu-Gi-Oh sells, per live seller", wide: true, estimate: true,
+      caption: (d.top.length ? "Best hours: " + d.top.map(function (t) { return t.label + " (" + money(t.score) + ")"; }).join(", ") + ". " : "") +
+        "Category sales in that hour shared over the sellers live. Dotted = too few sellers sold then, so it is not ranked.",
+      body: C.heatmap({ cells: d.cells, hourLabel: hourLabel, label: "Category sales per live seller", fewLabel: "few sellers: less sure",
         tipRows: function (c) {
-          if (c.status === "no_data") return [["no data", "you have not streamed here"]];
-          var tips = [[isNum(c.score) ? money(c.score) : "no data", "score (per hour)"], [money(c.sales_per_hour_cents), "sales per hour (median)"],
-            [nf(c.shows), "streams"], [isNum(c.peak_viewers_median) ? nf(c.peak_viewers_median, 1) : "no data", "peak viewers (median)"],
-            [isNum(c.competition_median) ? nf(c.competition_median, 1) : "no data", "shows live in your notes"], [nf(c.notes), "notes"]];
-          if (c.status === "few") tips.push(["not ranked", "a best time needs 3 streams here"]);
-          if (isNum(c.length_estimated_shows) && c.length_estimated_shows > 0) tips.push([nf(c.length_estimated_shows), "from a file (length unknown, not scored)"]);
-          if (isNum(c.crowding_factor)) tips.push(["x " + c.crowding_factor.toFixed(2), "score change from your notes"]);
-          return tips;
+          if (c.status === "no_data") return [["no data", "no sellers seen live"]];
+          return [[money(c.score), "per live seller"], [money(c.sales_per_hour_cents), "whole category, that hour"],
+            [nf(c.live_sellers, 1), "sellers live (estimate)"], [nf(c.sellers_with_sales), "sellers with a sale"]];
         } }),
       table: function () {
-        var rows = cells.filter(function (c) { return c.status !== "no_data"; }).sort(function (a, b) { return (b.score || 0) - (a.score || 0); })
-          .map(function (c) { return [slot(c.weekday, c.hour), isNum(c.score) ? money(c.score) : null, money(c.sales_per_hour_cents), nf(c.shows),
-            isNum(c.peak_viewers_median) ? nf(c.peak_viewers_median, 1) : null, isNum(c.competition_median) ? nf(c.competition_median, 1) : null,
-            c.status === "few" ? "only 1-2 streams: not ranked" : ""]; });
-        return C.table(["Slot", "Score", "Sales per hour", "Streams", "Peak viewers", "Shows live (notes)", ""], rows, { num: [0, 1, 1, 1, 1, 1, 0] });
+        return C.table(["Slot", "Per live seller", "Whole category", "Sellers live", ""], d.cells.slice().sort(function (a, b) { return (b.score || 0) - (a.score || 0); })
+          .map(function (c) { return [c.label, isNum(c.score) ? money(c.score) : null, money(c.sales_per_hour_cents), nf(c.live_sellers, 1), c.status === "few" ? "few sellers: not ranked" : ""]; }),
+          { num: [0, 1, 1, 1, 0] });
       },
-      sources: pick(d.sources, ["whatnot_api", "whatnot_csv", "notes"]), exportName: "besttimes" }));
+      sources: src, exportName: "market" }));
+
+    grid.appendChild(card({ title: "Yu-Gi-Oh next to other card games", caption: p.label + ".",
+      body: C.table(["Game", "Sales a day", "Sellers", "Average sale", "Per live seller-hour"], d.games.map(function (g) {
+        return [g.label, money(g.sales_per_day_cents), nf(g.sellers), money(g.avg_sale_cents), money(g.per_live_seller_hour_cents)]; }), { num: [0, 1, 1, 1, 1] }),
+      sources: src }));
+    if (d.history.length > 1) {
+      grid.appendChild(card({ title: "Yu-Gi-Oh category over time", caption: "One row per period. What Weftify sees can change between periods.",
+        body: C.table(["Period", "Sales a day", "Sellers", "Average sale"], d.history.slice().reverse().map(function (g) {
+          return [day(g.start_day) + " - " + day(g.end_day, true), money(g.sales_per_day_cents), nf(g.sellers), money(g.avg_sale_cents)]; }), { num: [0, 1, 1, 1] }),
+        sources: src }));
+    }
+  }
+
+  /* ---------------------------------------------------------------- Best times */
+  function besttimes(d) {
+    main.appendChild(heading("Best times to sell", "From all Yu-Gi-Oh sellers together. Your streams are counted in as one seller."));
+    var n = notice(d);
+    if (n) { main.appendChild(n); main.appendChild(sourceLine(pick(d.sources, ["weftify"]))); return; }
+    var b = d.basis, src = pick(d.sources, ["weftify", "whatnot_api"]);
+    main.appendChild(el("div", { class: "notice" }, el("strong", { text: d.sentence })));
+    var tiles = el("div", { class: "tiles" });
+    d.week.slice(0, 3).forEach(function (w, i) {
+      tiles.appendChild(tile(["Best time", "Second", "Third"][i], w.label, money(w.per_hour_cents) + " an hour, " + nf(w.items_per_hour, 1) + " items per seller"));
+    });
+    tiles.appendChild(tile("How sure", b.sure.charAt(0).toUpperCase() + b.sure.slice(1), nf(b.days) + " days of sales so far, " + day(b.first_day) + " to " + day(b.last_day, true)));
+    main.appendChild(tiles);
+    main.appendChild(el("p", { class: "caption", text: (b.my_streams ? "Your " + nf(b.my_streams) + " streams make up " + nf(b.my_share_pct, 1) + "% of the hours counted. " : "") +
+      "New category numbers are added by themselves when Weftify publishes them." }));
+    var grid = el("div", { class: "grid" });
+    main.appendChild(grid);
+    grid.appendChild(card({ title: "Your next 7 days", wide: true, estimate: true,
+      caption: "The best 3 hours of each day." + (d.on_now.length ? " On all week: " + d.on_now.join(", ") + "." : ""),
+      body: C.table(["Day", "Best time", "Vs usual hour", "Per seller, an hour", "Sellers live", "On the calendar"], d.next_days.map(function (w) {
+        return [w.date_label, el("span", null, w.hours_label + " ", w.rank <= 3 ? badge("top 3", "good") : w.rank === 7 ? badge("slowest day", "warn") : null),
+          pct(w.vs_usual_pct), money(w.per_hour_cents), nf(w.live_sellers, 0), w.events.join(", ")];
+      }), { num: [0, 0, 1, 1, 1, 0], cls: "wide" }), sources: d.sources }));
+    grid.appendChild(card({ title: "Every hour of the week", wide: true, estimate: true,
+      caption: "How each hour sells for one seller, against the usual hour. It counts dollars and number of items equally, so a few expensive cards can't decide it. A few big sellers can still pull an hour up. Dotted = too few sellers sold then, so it is not ranked.",
+      body: C.heatmap({ cells: d.cells, hourLabel: hourLabel, label: "Best hours of the week", fewLabel: "few sellers: less sure",
+        tipRows: function (c) {
+          if (c.status === "no_data") return [["no data", "no sellers seen live"]];
+          return [[pct(c.score), "against the usual hour"], [money(c.per_hour_cents), "per live seller"], [nf(c.live_sellers, 1), "sellers live (estimate)"]];
+        } }),
+      table: function () {
+        return C.table(["Hour", "Against usual", "Per live seller", "Sellers live", ""], d.cells.filter(function (c) { return isNum(c.score); }).sort(function (a, c) { return c.score - a.score; })
+          .map(function (c) { return [c.label, pct(c.score), money(c.per_hour_cents), nf(c.live_sellers, 1), c.status === "few" ? "few sellers: not ranked" : ""]; }), { num: [0, 1, 1, 1, 0] });
+      }, sources: src }));
+    grid.appendChild(card({ title: "By time of day", wide: true, estimate: true,
+      body: C.table(["Time of day", "Vs usual hour", "Per seller, an hour", "Items, an hour", "Sellers live"], d.blocks.map(function (r) {
+        return [r.label, isNum(r.vs_usual_pct) ? pct(r.vs_usual_pct) : null, isNum(r.per_hour_cents) ? money(r.per_hour_cents) : null,
+          isNum(r.items_per_hour) ? nf(r.items_per_hour, 1) : null, isNum(r.live_sellers) ? nf(r.live_sellers, 0) : null];
+      }), { num: [0, 1, 1, 1, 1] }), sources: src }));
+  }
+
+  /* ---------------------------------------------------------------- Months */
+  var MONTH_WORD = { better: "Usually better", slower: "Usually slower", mixed: "No clear pattern", no_data: "no data" };
+  function months(d) {
+    main.appendChild(heading("Months and seasons", "Which months are usually good for Yu-Gi-Oh, and a record of the whole category for every month."));
+    var n = notice(d);
+    if (n) main.appendChild(n);
+    var wiki = pick(d.sources, ["wikipedia"]), L = d.latest;
+    if (d.sentence) main.appendChild(el("div", { class: "notice" }, el("strong", { text: d.sentence })));
+    main.appendChild(el("div", { class: "tiles" },
+      tile("Yu-Gi-Oh interest, " + (L ? L.label : "latest month"), L && isNum(L.yoy_pct) ? pct(L.yoy_pct) : "no data", "against the same month a year before"),
+      tile("Next 3 months", d.coming.map(function (m) { return m.label.slice(0, 3); }).join(", "), d.coming.map(function (m) { return MONTH_WORD[m.verdict].toLowerCase(); }).join(", ")),
+      tile("Category sales recorded", nf(d.market_months) + " of " + d.months_needed + " months", d.market_months < d.months_needed ? "a full year is needed to compare months on sales" : "a full year recorded")));
+    var grid = el("div", { class: "grid" });
+    main.appendChild(grid);
+    var short = d.months.map(function (m) { return m.label.slice(0, 3); });
+    grid.appendChild(card({ title: "Yu-Gi-Oh interest, month by month", wide: true, estimate: true,
+      caption: "People who read the Yu-Gi-Oh card game's Wikipedia page each month. It shows interest, not sales." +
+        (d.games.length && L ? " " + L.label + " against a year before: " + d.games.filter(function (g) { return isNum(g.yoy_pct); }).map(function (g) { return g.label + " " + pct(g.yoy_pct); }).join(", ") + "." : ""),
+      body: C.lineChart({ x: short, xLong: d.months.map(function (m) { return m.label; }), markers: true, zero: true, label: "Yu-Gi-Oh interest by month", fmt: function (v) { return nf(v); }, tickFmt: plainTick,
+        series: d.interest_chart.map(function (y, i) { return { label: String(y.year), color: i + 1, values: y.values }; }) }),
+      table: function () { return C.table(["Month"].concat(d.interest_chart.map(function (y) { return String(y.year); })), short.map(function (m, i) {
+        return [m].concat(d.interest_chart.map(function (y) { return isNum(y.values[i]) ? nf(y.values[i]) : null; })); }), { num: [0, 1, 1, 1] }); },
+      sources: wiki }));
+    grid.appendChild(card({ title: "The 12 months", wide: true, estimate: true,
+      caption: "Interest against that year's average, over the last 10 years. A month is called better or slower only when at least 8 in 10 years agree, and even then one may be luck.",
+      body: C.table(["Month", "Usually", "Against average", "Range over the years", "Years above average", "All sellers, a day"], d.months.map(function (m) {
+        return [m.label, m.verdict === "better" ? badge(MONTH_WORD.better, "good") : m.verdict === "slower" ? badge(MONTH_WORD.slower, "warn") : MONTH_WORD[m.verdict],
+          isNum(m.vs_average_pct) ? pct(m.vs_average_pct) : null, isNum(m.low_pct) ? pct(m.low_pct) + " to " + pct(m.high_pct) : null, m.years ? m.years_above + " of " + m.years : null,
+          isNum(m.market_per_day_cents) ? money(m.market_per_day_cents) : null]; }), { num: [0, 0, 1, 1, 1, 1] }),
+      sources: pick(d.sources, ["wikipedia", "weftify"]) }));
+    grid.appendChild(card({ title: "The 4 seasons", estimate: true,
+      body: C.table(["Season", "Interest against average", "All sellers, a day"], d.seasons.map(function (x) {
+        return [x.label + " (" + x.months + ")", isNum(x.vs_average_pct) ? pct(x.vs_average_pct, 1) : null, isNum(x.market_per_day_cents) ? money(x.market_per_day_cents) : null]; }), { num: [0, 1, 1] }),
+      sources: pick(d.sources, ["wikipedia", "weftify"]) }));
+    d.years.forEach(function (y, i) {
+      grid.appendChild(card({ title: String(y.year) + ", month by month", wide: true,
+        caption: "All sellers: what the whole category sold a day, over the days Weftify has published. The last two columns are yours.",
+        body: C.table(["Month", "All sellers, a day", "Days seen", "Vs a year before", "Interest vs a year before", "Sealed prices vs a year before", "Your streams", "Your sales"], y.months.slice().reverse().map(function (m) {
+          return [m.label + (m.so_far ? " (so far)" : ""), isNum(m.market_per_day_cents) ? money(m.market_per_day_cents) : null, m.market_days ? nf(m.market_days) : null,
+            isNum(m.market_yoy_pct) ? pct(m.market_yoy_pct) : null, isNum(m.interest_yoy_pct) ? pct(m.interest_yoy_pct) : null, isNum(m.price_yoy_pct) ? pct(m.price_yoy_pct) : null,
+            nf(m.streams), m.streams ? money(m.sales_cents) : null];
+        }), { num: [0, 1, 1, 1, 1, 1, 1, 1], cls: "wide" }),
+        sources: d.sources, exportName: i === 0 ? "months" : null }));
+    });
   }
 
   /* ---------------------------------------------------------------- Products */
@@ -860,8 +966,10 @@
   var PAGES = {
     overview: function () { return load("/api/overview", overview); },
     category: function () { return load("/api/category", category); },
+    market: function () { return load("/api/market", market); },
     me: function () { return load("/api/me", me); },
-    besttimes: function () { return load("/api/besttimes", besttimes); },
+    besttimes: function () { return load("/api/plan", besttimes); },
+    months: function () { return load("/api/seasons", months); },
     products: function () { return load("/api/products", products); },
     future: function () { return load("/api/future", future); },
     live: function () { return load("/api/live", live); },

@@ -19,6 +19,8 @@ SOURCES = {
     "newsbot":        {"label": "Yugioh_NewsBot calendar (sets, banlist, tournaments)", "every_h": 24},
     "calendar":       {"label": "Holidays, paydays and other calendar rules", "every_h": 24 * 7},
     "google_trends":  {"label": "Google Trends files you imported", "every_h": 24 * 35},
+    "weftify":        {"label": "Weftify (sales it saw across Whatnot sellers)", "every_h": 24},
+    "wikipedia":      {"label": "Wikipedia readers per month (interest, not sales)", "every_h": 24 * 4},
     "notes":          {"label": "Your category notes", "every_h": None},
 }
 

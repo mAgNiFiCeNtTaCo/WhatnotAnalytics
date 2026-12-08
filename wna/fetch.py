@@ -16,7 +16,7 @@ import urllib.parse
 import urllib.request
 from datetime import timezone
 
-USER_AGENT = "WhatnotAnalytics/1.0 (personal seller analytics; polite, low volume)"
+USER_AGENT = "PersonalStats/1.0 (personal use; polite, low volume)"
 
 
 class FetchError(Exception):

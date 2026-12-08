@@ -40,14 +40,16 @@ class WholeRun(unittest.TestCase):
         nb.close()
         os.environ["WNA_NEWSBOT_DB"] = str(nb_path)
         self.assertTrue(whatnot.set_token(TOKEN)[0])
-        self._fetchers = run.FETCHERS
+        self._fetchers, self._steps = run.FETCHERS, run.STEPS
+        # these two have their own tests (test_market.py, test_seasons.py); left in they would ask the real sites
+        run.STEPS = [s for s in run.STEPS if s[0] not in ("weftify", "wikipedia")]
         self.tcg = FakeFetcher(fixture_routes())
         self.opener = full_opener()
         run.FETCHERS = {"tcgcsv": self.tcg,
                         "whatnot": Fetcher(min_interval=0, opener=self.opener, sleep=lambda s: None)}
 
     def tearDown(self):
-        run.FETCHERS = self._fetchers
+        run.FETCHERS, run.STEPS = self._fetchers, self._steps
         for k, v in self._old.items():
             if v is None:
                 os.environ.pop(k, None)

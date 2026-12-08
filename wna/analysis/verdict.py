@@ -3,7 +3,7 @@ from datetime import timedelta
 
 from .. import db
 from ..timeutil import local_date
-from . import besttimes, me
+from . import besttimes, me, plan
 from . import shows as showmod
 from .category import CategoryData
 from .common import ALL_SOURCES, envelope, fmt_date, fmt_pct, get_now
@@ -123,7 +123,11 @@ def overview(conn, now=None):
 
     today = local_date(now, tz)
     bits = [cat["sentence"], mine["sentence"], answer["sentence"]]
-    if best:
+    hours = plan.plan(conn, now)
+    best_hours = hours["sentence"]          # from all sellers; the own-streams line below is only for when there are none
+    if best_hours:
+        bits.append(best_hours)
+    elif best:
         bits.append(f"Best time so far: {best['label']} (from {best['shows']} of your own past streams).")
     elif best_note:
         bits.append(f"Best time so far: {best_note[0].lower()}{best_note[1:]}")
@@ -134,7 +138,8 @@ def overview(conn, now=None):
         else:
             bits.append(f"Next demand bump: {bump['title']} on {when}.")
     env.update(headline=_headline(cat, mine), headline_details=[b for b in bits if b], category=cat, me=mine,
-               who=answer, best_time=best, best_time_note=best_note, next_bump=bump,
+               who=answer, best_time=best, best_time_note=best_note,
+               best_hours=best_hours, next_bump=bump,
                tables_note=_tables_note(cat, mine))
 
     states = (cat["status"], mine["status"])

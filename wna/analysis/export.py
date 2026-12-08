@@ -5,10 +5,11 @@ times in UTC and in the owner's local time, and 'no data' is an empty cell (neve
 """
 from .. import db
 from ..timeutil import parse_iso
-from . import besttimes, category, forecast, me
+from . import besttimes, category, forecast, market, me, seasons
 from .common import WEEKDAYS, get_now, hour_label, local_text, usd
 
-NAMES = ("shows", "orders", "category_weekly", "price_index", "trends", "notes", "besttimes", "forecast", "events")
+NAMES = ("shows", "orders", "category_weekly", "price_index", "trends", "notes", "besttimes", "forecast", "events",
+         "market", "months")
 
 
 def _blank(v):
@@ -141,8 +142,32 @@ def _events(conn, now):
     return headers, rows
 
 
+def _market(conn, now):
+    data = market.market(conn, now)
+    headers = ["Snapshot (Weftify)", "Weekday", "Hour", "All sellers: sales per hour ($)", "Live sellers (estimate)",
+               "Sales per live seller per hour ($, estimate)", "Sellers with a sale", "Status"]
+    words = {"ok": "ok", "few": "few sellers", "no_data": "no data"}
+    period = data["period"]["label"] if data["period"] else ""
+    rows = [[period, WEEKDAYS[c["weekday"]], hour_label(c["hour"]), usd(c["sales_per_hour_cents"]), c["live_sellers"],
+             usd(c["score"]), c["sellers_with_sales"], words[c["status"]]] for c in data["cells"]]
+    return headers, rows
+
+
+def _months(conn, now):
+    data = seasons.seasons(conn, now)
+    headers = ["Month", "All sellers: sales a day ($, Weftify)", "Days of it seen", "Yu-Gi-Oh readers (Wikipedia)",
+               "Readers against a year before (%)", "Sealed price index", "Prices against a year before (%)",
+               "Your streams", "Hours live", "Your sales ($)", "Orders", "Sales per hour live ($)"]
+    rows = [[m["month"], usd(m["market_per_day_cents"]), m["market_days"], _blank(m["interest"]),
+             _blank(m["interest_yoy_pct"]), _blank(m["price_index"]), _blank(m["price_yoy_pct"]), m["streams"],
+             _blank(m["hours"]), usd(m["sales_cents"]), _blank(m["orders"]), usd(m["per_hour_cents"])]
+            for y in data["years"][::-1] for m in y["months"]]
+    return headers, rows
+
+
 _TABLES = {"shows": _shows, "orders": _orders, "category_weekly": _category_weekly, "price_index": _price_index,
-           "trends": _trends, "notes": _notes, "besttimes": _besttimes, "forecast": _forecast, "events": _events}
+           "trends": _trends, "notes": _notes, "besttimes": _besttimes, "forecast": _forecast, "events": _events,
+           "market": _market, "months": _months}
 
 
 def table(conn, name, now=None):

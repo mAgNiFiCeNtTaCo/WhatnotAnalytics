@@ -68,12 +68,16 @@ TOKEN_SHAPE = re.compile(r"wn_[A-Za-z0-9_-]{10,400}")
 ANALYSIS = {
     "/api/overview":  ("wna.analysis.verdict", "overview", "verdict", {}),
     "/api/category":  ("wna.analysis.category", "trends", "category trends", {"weeks": (52, 4, 156)}),
+    "/api/market":    ("wna.analysis.market", "market", "all-sellers page", {}),
     "/api/me":        ("wna.analysis.me", "streams", "streams comparison", {"weeks": (12, 1, 104)}),
     "/api/besttimes": ("wna.analysis.besttimes", "heatmap", "best times", {}),
+    "/api/plan":      ("wna.analysis.plan", "plan", "best times plan", {}),
+    "/api/seasons":   ("wna.analysis.seasons", "seasons", "months and seasons", {}),
     "/api/products":  ("wna.analysis.products", "summary", "products", {}),
     "/api/future":    ("wna.analysis.future", "future", "calendar and forecast", {"days": (60, 7, 365)}),
 }
-EXPORTS = ("shows", "orders", "category_weekly", "price_index", "trends", "notes", "besttimes", "forecast", "events")
+EXPORTS = ("shows", "orders", "category_weekly", "price_index", "trends", "notes", "besttimes", "forecast", "events",
+           "market", "months")
 EVENT_KINDS = ("release", "banlist", "ycs", "regional", "tournament", "holiday", "shopping", "payday", "tax_season",
                "social_security", "promo", "other")
 EVENT_GAMES = ("yugioh", "pokemon", "onepiece", "sports", "all")

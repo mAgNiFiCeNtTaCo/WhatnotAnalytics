@@ -107,7 +107,7 @@ class CollectAll(Base):
         self.assertEqual(self.calls, ["backfill"])
 
     def test_the_real_step_table(self):
-        self.assertEqual([s[0] for s in run.STEPS], ["calendar", "newsbot", "tcgcsv", "whatnot"])
+        self.assertEqual([s[0] for s in run.STEPS], ["calendar", "newsbot", "tcgcsv", "whatnot", "weftify", "wikipedia"])
         self.assertEqual(run.BACKFILL_STEP[0], "backfill")
         self.assertEqual(run.BACKFILL_SECONDS, 30 * 60)
 

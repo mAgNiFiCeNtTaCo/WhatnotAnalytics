@@ -2,7 +2,8 @@
 
     python -m wna.run [--only SOURCE[,SOURCE]] [--backfill] [--quiet]
 
-One pass in this order: calendar, newsbot, tcgcsv (daily prices), whatnot (the owner's shows and orders).
+One pass in this order: calendar, newsbot, tcgcsv (daily prices), whatnot (the owner's shows and orders),
+weftify (category-wide sales, one page, read once a day), wikipedia (monthly interest, every three days).
 With --backfill it then continues the TCGCSV price-history backfill for at most 30 minutes.
 
 - A lock file (paths.lock_path(), stale after 2 hours) stops two runs at once.
@@ -29,7 +30,7 @@ _TOKEN_LIKE = re.compile(r"wn_[A-Za-z0-9_-]{10,}")
 
 # name on the command line -> source name in the runs table
 SOURCE_OF = {"calendar": "calendar", "newsbot": "newsbot", "tcgcsv": "tcgcsv_daily", "whatnot": "whatnot_api",
-             "backfill": "tcgcsv_archive"}
+             "weftify": "weftify", "wikipedia": "wikipedia", "backfill": "tcgcsv_archive"}
 ALIASES = {"tcgcsv_daily": "tcgcsv", "whatnot_api": "whatnot", "tcgcsv_archive": "backfill"}
 
 
@@ -59,12 +60,23 @@ def _whatnot(conn, stop):
     return whatnot.sync(conn, fetcher=FETCHERS.get("whatnot"))
 
 
+def _weftify(conn, stop):
+    from .collect import weftify
+    return weftify.sync(conn, fetcher=FETCHERS.get("weftify"))
+
+
+def _wikipedia(conn, stop):
+    from .collect import interest
+    return interest.sync(conn, fetcher=FETCHERS.get("wikipedia"))
+
+
 def _backfill(conn, stop):
     from .collect import tcgcsv
     return tcgcsv.backfill(conn, fetcher=FETCHERS.get("backfill"), stop=stop, max_seconds=BACKFILL_SECONDS)
 
 
-STEPS = [("calendar", _calendar), ("newsbot", _newsbot), ("tcgcsv", _tcgcsv), ("whatnot", _whatnot)]
+STEPS = [("calendar", _calendar), ("newsbot", _newsbot), ("tcgcsv", _tcgcsv), ("whatnot", _whatnot),
+         ("weftify", _weftify), ("wikipedia", _wikipedia)]
 BACKFILL_STEP = ("backfill", _backfill)
 
 
@@ -261,7 +273,7 @@ def _say(quiet, text):
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m wna.run", description="Collect new data once.")
-    ap.add_argument("--only", default="", help="comma list of: calendar, newsbot, tcgcsv, whatnot, backfill")
+    ap.add_argument("--only", default="", help="comma list of: calendar, newsbot, tcgcsv, whatnot, weftify, wikipedia, backfill")
     ap.add_argument("--backfill", action="store_true", help="also continue the price-history backfill (30 minutes at most)")
     ap.add_argument("--quiet", action="store_true", help="print nothing")
     ap.add_argument("--data", default="", help="data folder (default: the app's own)")

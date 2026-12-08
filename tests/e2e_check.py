@@ -49,11 +49,14 @@ BUYER_NAMES = ["Sample Buyer", "cardcollector", "Card Collector"]      # names i
 ENVELOPE = ("status", "need_days", "message", "estimate", "sources", "generated_at")
 STATUSES = ("ok", "not_enough_data", "no_data")
 EXPORTS = ("shows", "orders", "category_weekly", "price_index", "trends", "notes", "besttimes", "forecast",
-           "events")
+           "events", "market", "months")
 # URL -> the keys CONTRACT.md section 3 promises beyond the envelope
 PAGES = {
     "/api/overview": ("headline", "headline_details", "category", "me", "who", "best_time", "next_bump"),
     "/api/category": ("series", "notes_by_hour"),
+    "/api/market": ("period", "yugioh", "games", "cells", "top", "my_shows"),
+    "/api/plan": ("cells", "week", "next_days", "blocks", "basis", "sentence"),
+    "/api/seasons": ("months", "seasons", "years", "better", "slower"),
     "/api/me": ("shows", "usual"),
     "/api/besttimes": ("cells", "top"),
     "/api/products": ("rising", "falling", "chase_rising", "my_best_sellers", "upcoming"),
@@ -255,7 +258,7 @@ def check_pages(case):
 
     code, obj, _, _ = call("GET", "/api/status")
     ok = code == 200 and isinstance(obj, dict) and all(k in obj for k in ("version", "sources", "token", "backfill"))
-    ok = ok and len(obj["sources"]) == 8 and obj["token"].get("set") is False
+    ok = ok and len(obj["sources"]) == 10 and obj["token"].get("set") is False
     step("%s: GET /api/status (sources, token, price history, version)" % case, ok, obj)
     code, obj, _, _ = call("GET", "/api/notes")
     step("%s: GET /api/notes" % case, code == 200 and isinstance((obj or {}).get("notes"), list), code)

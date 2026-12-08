@@ -6,7 +6,8 @@ Yu-Gi-Oh signals and the calendar).
 
 ## The honest answer first
 
-**There is no allowed way to get how much Yu-Gi-Oh sells on Whatnot as a whole.**
+**Whatnot gives out no Yu-Gi-Oh category numbers.** Corrected 2026-12-08: Weftify publishes some for free (see
+"Outside Whatnot tools"), but as a snapshot that can be weeks old, so it can't judge the current week.
 
 - Whatnot's Seller API only returns your own account's data. Ask for another seller's show and you get "No such
   show, or it belongs to another seller."
@@ -14,7 +15,7 @@ Yu-Gi-Oh signals and the calendar).
   technology, or device to scrape, spider, or crawl the App or harvest or manipulate data". whatnot.com also
   refused every program that tried to read it (error 403). So the app will not count live Yu-Gi-Oh shows or
   viewers on whatnot.com by itself.
-- Every outside tool that shows category numbers gets them by scraping (Apify robots, browser add-ons that "spy"
+- The other outside tools that show category numbers get them by scraping (Apify robots, browser add-ons that "spy"
   on other sellers). Using them would put your seller account at risk. The one packaged product (WhatTrack) is a
   four-month-old beta that won't say how it gets its numbers, costs about $59 a month with a 12-month lock-in,
   and has no confirmed export.
@@ -51,6 +52,7 @@ how well it tracks real Yu-Gi-Oh buying on Whatnot / verdict.
 | Source | Verdict | Why |
 |---|---|---|
 | WhatCopilot / WhatTrack (about $59/mo, 12 months) | NO for now | Unproven beta, hidden method (likely scraping), no export. Look again mid-2027 |
+| **Weftify's public best-time page** (free, added 2026-12-08) | **USE**, one read a day | Sales, dollars and live sellers per weekday hour for the Yu-Gi-Oh category (first snapshot: 2026-09-18 to 2026-10-08). robots.txt allows reading it; its terms allow internal business use, so its data never goes into the public repo. It calls the numbers observations, not a full count, and doesn't say how it collects them. Its paid plan and Chrome add-on are NOT used (the add-on works through your signed-in Whatnot account) |
 | Selldeck, Viewnot, other own-shop add-ons ($0-25/mo) | NO | Only your own data, which the official API gives free; some read your logged-in pages |
 | Whatnot Spy, Live Boost "Spy Live" | **NO, against the rules** | Watch other sellers with your login; could get the account closed |
 | Apify scrapers, Bright Data ($250+/mo) | **NO, against the rules** | Scraping |
@@ -62,6 +64,7 @@ how well it tracks real Yu-Gi-Oh buying on Whatnot / verdict.
 |---|---|---|---|---|---|---|---|
 | **TCGCSV** (daily copy of TCGplayer prices) | Market, low, mid prices of every product including sealed boxes, for Yu-Gi-Oh (category 2), Pokemon (3), One Piece (68). Daily archives since 2024-02-08. No sales counts | Daily, about 20:00 UTC | "Permission is implicit"; own User-Agent, 100 ms between requests, under 10,000 a day, save to disk, never download the same archive twice | Plain web addresses, no account | Free | **Partial**: prices come from real TCGplayer sales and show heat, not volume | **USE** |
 | **Google Trends** | Search interest 0-100, back to 2004; same scale for Yu-Gi-Oh, Pokemon, One Piece, sports cards, and Whatnot itself | Near real time | Manual CSV download allowed. robots.txt blocks programs on the explore pages. The official API is a closed test (apply). pytrends is archived and unofficial | You download a CSV (about once a month), the app imports it | Free | **Partial**: interest leads buying | **USE** by hand; MAYBE apply for the API |
+| **Wikipedia page views** (added 2026-12-08) | Readers per month of each card game's English article, since July 2015 | Monthly, a day or two after the month ends | Wikimedia's official API, made for programs | Four small requests every three days, no account | Free | **Weak**: interest, not buying. The only long record there is, so it carries the Months page | **USE** |
 | **YGOPRODeck sets** | Every Yu-Gi-Oh set with its TCG release date, past and announced | Daily | Free, 20 requests a second, "download and store locally" | `cardsets.php` | Free | Calendar, not a measurement | **USE** (through NewsBot) |
 | **Yugioh_NewsBot database** | Sets 2001-2027, current banlist date, tournament results since 2026-10-11, single-card prices since 2026-11-03 | Twice a day | Your own database, read only | sqlite read-only, the same way YGOMath does | Free | Calendar + singles market | **USE** (with your OK) |
 | **Calendar rules** | US holidays, Black Friday to Christmas, tax refund season (mid-Feb to April), paydays (Fridays, 1st and 15th), Social Security Wednesdays, Whatnot promo days | Known ahead | Rules, no website | Worked out in the app | Free | Explains ups and downs; the only input known in advance | **USE** |

@@ -9,9 +9,9 @@ shortcut, or on your phone (see README.md).
 viewers, how often Whatnot showed your stream's tile to people (impressions), sales, orders, buyers. It also
 catches streams that sold nothing, which a sales file alone can't show.
 
-**It can't measure the Yu-Gi-Oh category on Whatnot.** Whatnot doesn't publish how many Yu-Gi-Oh shows run or
-how much they sell. Its Terms forbid programs that read the site, and any tool that claims those numbers gets
-them by breaking that rule. So the app **estimates** how busy Yu-Gi-Oh is from things it can see:
+**It can't measure this week's Yu-Gi-Oh sales across Whatnot.** Whatnot doesn't publish them, and its Terms forbid
+programs that read the site. The **All sellers** tab shows sales a company called Weftify counted across sellers,
+but those can be weeks old. So for this week the app **estimates** how busy Yu-Gi-Oh is from things it can see:
 
 - **Sealed prices** on TCGplayer: booster boxes, bundles and cases from the last two years of sets. Prices come
   from real sales, so rising prices mean buyers are chasing product. They show heat, not how many sold.
@@ -62,6 +62,18 @@ The **What the category estimate is made of** table lists each signal, its chang
 compares Yu-Gi-Oh with Pokemon and One Piece prices. If all three are down, it's the card market or Whatnot as
 a whole. If only Yu-Gi-Oh is down, it's the game.
 
+## All sellers
+
+Yu-Gi-Oh sales across Whatnot sellers, as published by Weftify. The top of the page says which dates they cover.
+Weftify doesn't see every sale and doesn't say how it counts them. The app looks for newer numbers every day.
+
+- **Your streams beside an average seller**: what you sold, next to what an average live Yu-Gi-Oh seller sold in
+  the same weekday hours. 100% = the same. A few big sellers can pull the average up, so read it as a rough guide.
+  Streams marked "same dates" ran during the days the numbers cover.
+- **When Yu-Gi-Oh sells**: each hour's category sales shared over the sellers live in that hour.
+
+These numbers don't change the verdict on the Overview.
+
 ## Category
 
 Week-by-week lines for Yu-Gi-Oh, Pokemon and One Piece: sealed price index, price heat (this week against the 8
@@ -86,12 +98,24 @@ stream:
 
 ## Best times
 
-A weekday by hour map from your own streams. A darker square means more sales per hour in that slot. A stream
-counts for every hour it covered. A slot with only 1-2 streams is pulled toward your overall middle and marked
-"less sure", and only slots with 3 or more streams can be named as your best time, so one lucky night can't
-win. Streams from an imported file without a real length don't count toward sales per hour. When 3 or more of
-your notes say a slot is crowded, its score goes down a little (never by more than about a third).
-Slots you've never streamed say "no data". It can't tell you about hours you've never tried.
+The best times to sell, from all Yu-Gi-Oh sellers together (Weftify's numbers). Your own streams are counted in as one
+seller, by the hours you were live, so they make up a small part.
+
+- **Your next 7 days**: the best 3 hours of each day, with paydays, releases and sales days from the calendar.
+- **Every hour of the week**: a darker square is a better hour. Dollars and number of items count equally, so a few
+  expensive cards can't make an hour look good.
+- **How sure**: it grows with the days of sales collected. Low is under 8 weeks, high is half a year.
+
+A few big sellers can pull an hour up, so a small stream may not see the same sales.
+
+## Months
+
+Which months and seasons are usually good, and a record of the whole category for every month.
+
+- **The 12 months**: how much people look up the Yu-Gi-Oh card game in that month, against that year's average, over 10
+  years (from Wikipedia's page counts). It shows interest, not sales, so read it as a hint.
+- **Year, month by month**: what all sellers sold a day, interest and sealed prices, with your own sales beside them.
+  Interest and prices are compared with the same month a year before, and category sales will be after a year.
 
 ## Products
 

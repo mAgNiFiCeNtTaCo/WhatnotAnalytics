@@ -198,6 +198,49 @@ CREATE TABLE IF NOT EXISTS trends (
     PRIMARY KEY (import_id, term, period_start)
 );
 
+-- ---------------------------------------------------------------- all sellers together (published by Weftify)
+-- One row per snapshot period and game. Totals Weftify observed, not a full count. Never published by us.
+CREATE TABLE IF NOT EXISTS market_snapshots (
+    source       TEXT NOT NULL,         -- 'weftify'
+    start_day    TEXT NOT NULL,         -- first and last day the snapshot covers (days in time_zone)
+    end_day      TEXT NOT NULL,
+    game         TEXT NOT NULL,         -- yugioh, pokemon, onepiece, magic, dragonball, lorcana
+    days         INTEGER NOT NULL,
+    time_zone    TEXT NOT NULL,
+    paid_units   INTEGER NOT NULL,
+    sales_cents  INTEGER NOT NULL,
+    sellers      INTEGER NOT NULL,      -- sellers with at least one paid sale
+    sale_days    INTEGER NOT NULL,
+    generated_at TEXT NOT NULL,         -- when Weftify made it
+    fetched_at   TEXT NOT NULL,
+    PRIMARY KEY (source, start_day, end_day, game)
+);
+CREATE TABLE IF NOT EXISTS market_cells (
+    source       TEXT NOT NULL,
+    start_day    TEXT NOT NULL,
+    end_day      TEXT NOT NULL,
+    game         TEXT NOT NULL,
+    weekday      INTEGER NOT NULL,      -- 0 = Monday, in the snapshot's time_zone
+    hour         INTEGER NOT NULL,
+    occurrences  INTEGER NOT NULL,      -- how many of that weekday the snapshot holds
+    paid_units   INTEGER NOT NULL,      -- sums over all occurrences
+    sales_cents  INTEGER NOT NULL,
+    sellers      INTEGER NOT NULL,      -- different sellers with a sale in this slot
+    sale_dates   INTEGER NOT NULL,      -- on how many of the occurrences something sold
+    live_sellers_sum INTEGER NOT NULL,  -- estimated live sellers, added up over the occurrences
+    PRIMARY KEY (source, start_day, end_day, game, weekday, hour)
+);
+
+-- ---------------------------------------------------------------- interest per month (Wikipedia readers)
+CREATE TABLE IF NOT EXISTS interest_months (
+    source     TEXT NOT NULL,           -- 'wikipedia'
+    game       TEXT NOT NULL,           -- yugioh, pokemon, onepiece, magic
+    month      TEXT NOT NULL,           -- 'YYYY-MM', finished months only
+    value      INTEGER NOT NULL,        -- page views by people
+    fetched_at TEXT NOT NULL,
+    PRIMARY KEY (source, game, month)
+);
+
 -- ---------------------------------------------------------------- calendar
 CREATE TABLE IF NOT EXISTS events (
     id          INTEGER PRIMARY KEY,

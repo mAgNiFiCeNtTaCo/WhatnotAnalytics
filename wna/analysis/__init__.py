@@ -2,6 +2,9 @@
 
 verdict.overview      /api/overview    is it the category or the owner's streams
 category.trends       /api/category    weekly series of the stand-ins for category demand
+market.market         /api/market      all Yu-Gi-Oh sellers together (Weftify snapshots)
+plan.plan             /api/plan        best times to sell: all sellers, the owner as one of them
+seasons.seasons       /api/seasons     best months, seasons and the record of every year
 me.streams            /api/me          every show next to 'your usual' and the category estimate
 besttimes.heatmap     /api/besttimes   weekday x hour map
 products.summary      /api/products    rising / falling products, best sellers, coming releases

@@ -37,7 +37,7 @@ import fakedata  # noqa: E402
 from wna.timeutil import iso  # noqa: E402
 
 PORT, DEBUG_PORT = 5596, 5597
-TABS = ["overview", "category", "me", "besttimes", "products", "future", "live", "notes", "import", "settings"]
+TABS = ["overview", "market", "category", "me", "besttimes", "months", "products", "future", "live", "notes", "import", "settings"]
 SIZES = [("desktop", 1366, 900, False), ("phone", 390, 844, True)]
 EDGE_PLACES = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
                r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]

@@ -3,19 +3,38 @@
 Analytics viewer for the owner's Whatnot Yu-Gi-Oh selling: is the category slow right now, or is it my streams?
 Runs on the PC (port 5590) and the phone over Tailscale (port 5591, PIN).
 
-## Where it stands (2026-12-03)
-- Built, reviewed, fixed and installed. 463 unit tests pass (`python -m unittest discover -s tests`), the
-  end-to-end check passes 186 of 186 (`python tests\e2e_check.py`).
-- Installed in `%LOCALAPPDATA%\Programs\WhatnotAnalytics`, Desktop + Start menu shortcuts, scheduled task
-  "Whatnot Analytics" daily 15:30 (first run 2026-12-04), below-normal priority, `--backfill --quiet`.
-- Live data `%LOCALAPPDATA%\WhatnotAnalytics\data\analytics.db` (40 MB): calendar 642 rows, NewsBot 234 events,
-  23,420 TCGplayer products, prices for 2026-12-03 plus weekly history 2025-01-29 to 2026-12-02 (97 weeks,
-  319,645 rows). The older weeks back to 2024-02-08 load on the next daily runs (tcgcsv.com answered 429).
-- No Whatnot data yet: the owner still has to make the new token and paste it in Settings.
-- Owner to-do: token (read:shows, read:reports, read:orders); `python tools\phone_firewall.py` and run its
-  command as admin for the phone; optional monthly Google Trends CSV.
+## Where it stands (2026-12-08)
+- Working and installed in `%LOCALAPPDATA%\Programs\WhatnotAnalytics` (Desktop + Start menu shortcuts, daily task 15:30).
+  507 unit tests pass (`python -m unittest discover -s tests`), end-to-end check 206 of 206
+  (`python tests\e2e_check.py`). After an update the app has to be stopped and opened again.
+- Live data `%LOCALAPPDATA%\WhatnotAnalytics\data\analytics.db` (50 MB): the owner's token works (Seller API), prices
+  from 2024-02-14 (406,753 rows, backfill done), Weftify's category snapshot of 2026-09-18 to 2026-10-08, Wikipedia
+  readers per month since 2015. No Google Trends file and no hand notes yet.
+- 12 tabs. New since 2026-12-03: **All sellers** and **Months**; **Best times** now comes from all sellers together.
 
 ## Log
+### 2026-12-08: Category-wide sales, best times from all sellers, best months
+- **All sellers tab** (`wna/collect/weftify.py`, `analysis/market.py`): Weftify's free public page has category sales per
+  weekday hour. Read once a day (owner's OK), robots.txt checked each time, data never published. This corrects the
+  2026-12-03 finding that no category numbers exist. The snapshot can be weeks old, so it never feeds the verdict.
+- **Best times** (`analysis/plan.py`, `/api/plan`): first built on the owner's own order times; the owner rejected that:
+  it must use all the data, now and as it grows, with their streams only counted in. Now every snapshot is pooled (a day
+  never counts twice) and the owner is one seller among all. Ranked on dollars and items sold, half and half, because on
+  dollars alone a few expensive cards made a quiet afternoon win. Page: next 7 days with calendar, hour map, how sure.
+- **Months tab** (`wna/collect/interest.py`, `analysis/seasons.py`, `/api/seasons`): Wikipedia readers per month (official
+  Wikimedia API, free) over 10 years, each month against the 12 months around it. "Better" or "slower" needs 8 in 10
+  years to agree; at 7 in 10 the answer changed with the years chosen. Result: January and March a little better, June
+  slower, seasons nearly equal. Plus a month-by-month record of the category; comparing months on sales starts by itself
+  once all 12 months are recorded.
+- Found on the way: the server's token filter blanks any text with `wn_` and 10 letters after it, so a field named
+  `own_per_hour_cents` vanished from the page. Fields renamed `my_...`, and a test guards it.
+- Requests to other sites no longer carry the project's name (`wna/fetch.py` USER_AGENT).
+- Tests: 507 pass, e2e 206/206, wording scan 0 hits, pages checked on desktop and phone size.
+- Resources 2026-12-08 03:31 (app open): WhatnotAnalytics 1 process, 0% CPU, 37 MB RAM, ports 5590 5591, 21 MB on disk;
+  whole PC CPU 6% of 32 threads, RAM 29.8 of 64 GB, GPU 38%.
+- Next: wait for newer Weftify snapshots (none since 2026-10-10; confidence stays low until 8 weeks of days are in).
+  Possible: use Wikipedia interest as an automatic signal in the weekly verdict (not asked yet).
+
 ### 2026-12-03: First build with a canvas team (research, plan, build, review, fix)
 - Research (4 stations) -> `DATA_SOURCES.md`: no allowed source of category-wide Whatnot numbers exists (Terms
   section 13 forbid automated reading; every third-party tool scrapes). The category is an estimate from
